@@ -1,0 +1,25 @@
+{
+  "retrieved_utc": "2026-11-01T14:07:00.974098+00:00",
+  "files": {
+    "pathways.tsv": {
+      "url": "https://rest.kegg.jp/list/pathway/hsa",
+      "sha256": "345290b203a665fa7604f36ba51d78095a712c6c02820fb09fde82a5a90c0a3a",
+      "bytes": 22117
+    },
+    "gene_pathway.tsv": {
+      "url": "https://rest.kegg.jp/link/pathway/hsa",
+      "sha256": "06fc6aa2bed0fa6c5a8e7a59dd8740f8301aeef754344cd162447ccdf7c8b5f9",
+      "bytes": 926259
+    },
+    "genes.tsv": {
+      "url": "https://rest.kegg.jp/list/hsa",
+      "sha256": "ec3c5896ed611b526b681d40a95ac593b802954574a36e357bf1827e70db94e3",
+      "bytes": 2622690
+    },
+    "release.txt": {
+      "url": "https://rest.kegg.jp/info/kegg",
+      "sha256": "2ae9b3e324bed4c2a4eb4bb18c9b7d21310449d65e9da9ee4f2f2a1265c75c6f",
+      "bytes": 811
+    }
+  }
+}

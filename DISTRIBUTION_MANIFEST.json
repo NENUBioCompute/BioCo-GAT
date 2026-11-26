@@ -1,0 +1,58 @@
+{
+  "workflow": "bioco_gat_main_only",
+  "source_actual_config_unchanged": true,
+  "restricted_adni_data_bundled": false,
+  "models": [
+    "bioco_gat"
+  ],
+  "numerical_core_sha256": {
+    "train.py": "30d937d2d0fbaffaa5e67c90b11f8108bb6fc74397ea10fb7caddd0cb74ff5a8",
+    "bioco_model.py": "a1801b1769808e35eb06c8c408e4b491995b5f480fab30556c955fcdb132d6a8",
+    "backbone.py": "2a8705a8a49ca16292e2937f74542d37bb5298cc8575f2e022dd9c9ffa3c651d",
+    "gat.py": "875bfa208a1db8918896841dccfc3468a1f569c7938b8eede1df86657e750aec",
+    "clinical_gat_data.py": "b4455d9e8872d8d87197082d406a74ce21b79bafbf2d80ddef43014df2acd3cd",
+    "calibration.py": "81cc6ed0b2b3bdbfd62f3deb5bc19c66ce422aea8b7661a7b67b61433ae3d61f",
+    "topology.py": "3cb871cba8800cd12a83dc4f3005a7a85e891549a970f88bffaf8eedf97bb8e7"
+  },
+  "active_code_sha256": {
+    "main_experiment/bootstrap.py": "3bf2aedaab6aae79d6d88003aba52bf9c2720865cc8b203dec3054905d933c4b",
+    "main_experiment/engine.py": "f046bbf481e5a0d22364f68cc374824957fedfd1a9ebd1a803ca3f960e30af3f",
+    "main_experiment/report.py": "71c3e2b3d8ee4928aac421409cb916b28b082b70f80c8f33edb7e9ab9610b8a5",
+    "main_experiment/__init__.py": "3f7cfbcae7397a733ff1d6334d02f5a30c885b4ff6f9cf9f69670bc8a2225631",
+    "main_experiment/tests/test_public_inputs.py": "18d43772311465bf4c80b78e09b24ce851a2717f8aa4126ff86a5d0dfa3fb917",
+    "main_experiment/tests/test_workflow.py": "5c992025ab339667019794a2751db5c4b1b9930955be3541679133e7f1759400",
+    "server/accept_outputs.py": "3aa4c7a9cdfd283bb143a8712cd2f4756dcbabf140d36c1115a00afde0ea72cb",
+    "server/main_pipeline.py": "d0ec13d4182027933e1a5dc0d1d455adb87a8fe67a2de45d46e0ed50e22c5a07",
+    "server/pipeline.py": "3fa07151a0a38eefe8fdf21c061cdad66d77518e9322d84cf8a78ccb61ef1a4c",
+    "server/workflow.py": "3fa07151a0a38eefe8fdf21c061cdad66d77518e9322d84cf8a78ccb61ef1a4c",
+    "scripts/export_geo_inputs.py": "d03473f466c99d8991b633efd96f83030d60410c090e818429c5a5900ab107a6",
+    "scripts/import_server_graph.py": "75b4618d9a2172fef96e70ab5c5e11a81714ccea82ff1cb303f0e4afd12aca57",
+    "scripts/prepare_workspace.py": "f7d279276fc0623c511250162da37c63197bdb7013b6fed1df0ca7de2bf3891b",
+    "scripts/run_experiments.py": "7eb296caa997b740f51f1a5035e07088b4afaab298dccfaf8f3561150b042858",
+    "bioco_comparison/vendor/data_io.py": "c52d8815641ab97b1d97d6d100efb5d201cb22f24252421a329f4084fa54fc9b",
+    "bioco_comparison/vendor/input_policy.py": "ec89b893b71bac9a25f7fdf23a6a4d57b77ca031b80ea658dc90539e09836d77",
+    "graph_stage/release.py": "6e9d0d32e7d5478d1808b00a96922efb6aa76646bbf1785859fdd40f5a8247d4"
+  },
+  "removal_manifest": "MAIN_ONLY_REMOVALS.json",
+  "initial_distribution_manifest": "docs/INITIAL_DISTRIBUTION_MANIFEST.json",
+  "protected_unused_resources": "Public/pretrained input resources retained without experimental runners",
+  "default_input": "datasets/geo_public_prior_server_20261106_v1/bioco_portable",
+  "optional_authorized_adni_support": true,
+  "public_input_cohort_counts": {
+    "GSE144858": {
+      "0": 89,
+      "1": 83
+    },
+    "GSE153712": {
+      "0": 247,
+      "1": 124
+    }
+  },
+  "public_input_manifest_sha256": "97d0646d9ac274d3f949fafea36f647e7474f66d1399556c7dc833b183fbd68a",
+  "default_graph_prior": {
+    "name": "prior_server_20261106_v1",
+    "checkpoint_sha256": "1afd2d2646f01b30e088b24f522d345b6a9ecb20fc3d89efbb9d5d67934dc301",
+    "embedding_sha256": "9878fb6ccd595010b3332e5bfe4e553add61f4931529d0750d791b693f2fc53d",
+    "note": "Exact frozen graph inputs inherited from the source package; no new graph training or acceptance."
+  }
+}

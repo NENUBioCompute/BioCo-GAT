@@ -1,0 +1,6 @@
+sample_id,methylcog_raw,methylcog_z,n_cpgs_expected,n_cpgs_available,n_cpgs_missing,percent_cpgs_missing
+synthetic_sample_1,-0.001652951,-0.005729336,29,29,0,0
+synthetic_sample_2,-0.044476575,-0.154161429,29,29,0,0
+synthetic_sample_3,-0.115672271,-0.400934707,29,29,0,0
+synthetic_sample_4,0.052454335,0.181813353,29,29,0,0
+synthetic_sample_5,-0.151134286,-0.52385053,29,29,0,0

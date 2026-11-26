@@ -1,0 +1,4 @@
+# Install the CUDA/CPU PyTorch build for your machine first.
+PyYAML>=6.0,<7
+torch-geometric>=2.3,<3
+# Other numerical/reporting packages are in server/requirements.txt.

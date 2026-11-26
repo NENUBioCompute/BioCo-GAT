@@ -1,0 +1,597 @@
+{
+  "sha": "24bdbdda85f59e58752d817464fabca61eb50559",
+  "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/trees/24bdbdda85f59e58752d817464fabca61eb50559",
+  "tree": [
+    {
+      "path": ".DS_Store",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8776745ef8a32d6c499e11c9bde13dd1a32bed85",
+      "size": 8196,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/8776745ef8a32d6c499e11c9bde13dd1a32bed85"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b7a4503c651bc334c44e8989d4487a5b9ab75bed",
+      "size": 3149,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/b7a4503c651bc334c44e8989d4487a5b9ab75bed"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
+      "size": 35149,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/f288702d2fa16d3cdf0035b15a9fcbc552cd88e7"
+    },
+    {
+      "path": "MAPLE_inference.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "792d9c68650c752f77fa77840588342c9c8d6883",
+      "size": 1976,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/792d9c68650c752f77fa77840588342c9c8d6883"
+    },
+    {
+      "path": "MAPLE_train.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "ef31bbcd87c3204321b8ece90771d924000d86a1",
+      "size": 27049,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/ef31bbcd87c3204321b8ece90771d924000d86a1"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9d95b495d9f9a1c0027341ce1763c8d6a31cd1bf",
+      "size": 4054,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/9d95b495d9f9a1c0027341ce1763c8d6a31cd1bf"
+    },
+    {
+      "path": "SetupEnvironment.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "16e861200d944d55515f002d72bed3f88989a67c",
+      "size": 224,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/16e861200d944d55515f002d72bed3f88989a67c"
+    },
+    {
+      "path": "bioage_pipeline.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ab51383a68cbf5d45c71a7d9a0880056ffb08981",
+      "size": 18111,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/ab51383a68cbf5d45c71a7d9a0880056ffb08981"
+    },
+    {
+      "path": "checkpoints",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2fa25952eb84f4a138b223e81971cd89fc9d8ff7",
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/trees/2fa25952eb84f4a138b223e81971cd89fc9d8ff7"
+    },
+    {
+      "path": "checkpoints/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8e4cd547cdfcfe2013417f01aea618ea3b7fe01b",
+      "size": 50,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/8e4cd547cdfcfe2013417f01aea618ea3b7fe01b"
+    },
+    {
+      "path": "config.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c422d20461f43dee3a3e92c4288b61d405a78b8",
+      "size": 864,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/2c422d20461f43dee3a3e92c4288b61d405a78b8"
+    },
+    {
+      "path": "config.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f02be2c742d1c44bd47ae6c6b847e962e2648af4",
+      "size": 1621,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/f02be2c742d1c44bd47ae6c6b847e962e2648af4"
+    },
+    {
+      "path": "data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0f25fb1265ba49d186a78f618550f137a82b1486",
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/trees/0f25fb1265ba49d186a78f618550f137a82b1486"
+    },
+    {
+      "path": "data/.DS_Store",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0a5e4a3d67756ae6c7138c27aebb4f16d4a1bc8f",
+      "size": 6148,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/0a5e4a3d67756ae6c7138c27aebb4f16d4a1bc8f"
+    },
+    {
+      "path": "data/cpgs_age.npy",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7cb6c9b9753b8b1b0853ad08cc07c037f0d38c4c",
+      "size": 2804528,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/7cb6c9b9753b8b1b0853ad08cc07c037f0d38c4c"
+    },
+    {
+      "path": "data/cpgs_blood_CVD.npy",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a6bd505f6e9690baa56afb500c62d84cf5a0aa6",
+      "size": 12298408,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/6a6bd505f6e9690baa56afb500c62d84cf5a0aa6"
+    },
+    {
+      "path": "data/cpgs_blood_T2D.npy",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13f3cbd32da804095747a6eb71659feed3ffd290",
+      "size": 12128608,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/13f3cbd32da804095747a6eb71659feed3ffd290"
+    },
+    {
+      "path": "data/cvd_risk_scores.h5ad",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "99dfe9eb3159bc851719d4028294141946c4b59e",
+      "size": 362871,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/99dfe9eb3159bc851719d4028294141946c4b59e"
+    },
+    {
+      "path": "data/t2d_risk_scores.h5ad",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89c745bca6517d3c5a09173d7ad93ad9e4163899",
+      "size": 300240,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/89c745bca6517d3c5a09173d7ad93ad9e4163899"
+    },
+    {
+      "path": "data_process",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "717bf1bae74c45de91b6bbe3559b06a12ba4e67f",
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/trees/717bf1bae74c45de91b6bbe3559b06a12ba4e67f"
+    },
+    {
+      "path": "data_process/850k_GMQN.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "927a265385a3524c49a1ac5c2b7086a1ac8c45c8",
+      "size": 8501,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/927a265385a3524c49a1ac5c2b7086a1ac8c45c8"
+    },
+    {
+      "path": "data_process/Age_DataPrepare.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "13821c9bc7eae3b9f2960a360094cc0f888a9005",
+      "size": 9482,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/13821c9bc7eae3b9f2960a360094cc0f888a9005"
+    },
+    {
+      "path": "data_process/CVD_DataPrepare.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7a1c2254e5e19c8ab89dae826f532168b923e3a4",
+      "size": 23251,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/7a1c2254e5e19c8ab89dae826f532168b923e3a4"
+    },
+    {
+      "path": "data_process/GEO_process_450k.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c2805a876b68c2ad55d01218640e432c3e3d0487",
+      "size": 10221,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/c2805a876b68c2ad55d01218640e432c3e3d0487"
+    },
+    {
+      "path": "data_process/GEO_process_850k.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1513035e691641e663ec53d1d949cae11a562a07",
+      "size": 11238,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/1513035e691641e663ec53d1d949cae11a562a07"
+    },
+    {
+      "path": "data_process/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a7c30093803f90791b1362a511e98332033c9105",
+      "size": 846,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/a7c30093803f90791b1362a511e98332033c9105"
+    },
+    {
+      "path": "data_process/T2D_DataPrepare.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "16813e1161986d76bb5b26fee614bd342616f46e",
+      "size": 20682,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/16813e1161986d76bb5b26fee614bd342616f46e"
+    },
+    {
+      "path": "data_process/blood_test_data.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e1fc3292800bd02013b9c061b9e4611faaadb96e",
+      "size": 5012,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/e1fc3292800bd02013b9c061b9e4611faaadb96e"
+    },
+    {
+      "path": "data_process/diabetes.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56285e0fff446e36c777be9791ea2e443f65d1f7",
+      "size": 2158,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/56285e0fff446e36c777be9791ea2e443f65d1f7"
+    },
+    {
+      "path": "data_process/diabetes.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0f2a87111918a3ad6a6fef92be6a4bfe38da24c9",
+      "size": 15352,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/0f2a87111918a3ad6a6fef92be6a4bfe38da24c9"
+    },
+    {
+      "path": "data_process/dict_850k_ctrl.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5d9a980e82e2e326bc6cb703ddc203ab46bb61d6",
+      "size": 30660,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/5d9a980e82e2e326bc6cb703ddc203ab46bb61d6"
+    },
+    {
+      "path": "data_process/ewas_process_450k.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "2664e02bdbfa0970b09481a745665b62fb46107c",
+      "size": 15264,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/2664e02bdbfa0970b09481a745665b62fb46107c"
+    },
+    {
+      "path": "data_process/heart_disease.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c6192991b69e56c7fa73a2666b7e509ce88c2ab",
+      "size": 3668,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/3c6192991b69e56c7fa73a2666b7e509ce88c2ab"
+    },
+    {
+      "path": "data_process/heart_disease.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed414a6764583e54af78affc0f9a3df5bf182fa3",
+      "size": 13093,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/ed414a6764583e54af78affc0f9a3df5bf182fa3"
+    },
+    {
+      "path": "data_process/merge_ewas_datahub.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3eaeaf8be36e562ba3b8afc8a983a93fc4d712a7",
+      "size": 9942,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/3eaeaf8be36e562ba3b8afc8a983a93fc4d712a7"
+    },
+    {
+      "path": "data_process/rawdata_process.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f00f94923438065fdd19a895505b6127ffca3be1",
+      "size": 2261,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/f00f94923438065fdd19a895505b6127ffca3be1"
+    },
+    {
+      "path": "data_process/stroke.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a4f4379f457123aa85351b20df2823efaf9035d3",
+      "size": 8929,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/a4f4379f457123aa85351b20df2823efaf9035d3"
+    },
+    {
+      "path": "data_process/stroke.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7e6f89935ebe33d03bcfc203f50b54035078b50b",
+      "size": 10054,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/7e6f89935ebe33d03bcfc203f50b54035078b50b"
+    },
+    {
+      "path": "examples",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d688510a685009288bead8686ce2f6ceb1d35b1f",
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/trees/d688510a685009288bead8686ce2f6ceb1d35b1f"
+    },
+    {
+      "path": "examples/.DS_Store",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b91b39ed8d11089e9520f8b4b82359edabaec858",
+      "size": 6148,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/b91b39ed8d11089e9520f8b4b82359edabaec858"
+    },
+    {
+      "path": "examples/MAPLE_output.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7ee2ae5ddafdadd59a4cc566fd66a2d99af3ca76",
+      "size": 343,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/7ee2ae5ddafdadd59a4cc566fd66a2d99af3ca76"
+    },
+    {
+      "path": "examples/RAW",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fcca40807a6ea492d027259ff005e457dd494a6b",
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/trees/fcca40807a6ea492d027259ff005e457dd494a6b"
+    },
+    {
+      "path": "examples/RAW/GSM6425155_Grn.idat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9f817b526e72a5f67cd61c5425f3598d31ba77e7",
+      "size": 13687006,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/9f817b526e72a5f67cd61c5425f3598d31ba77e7"
+    },
+    {
+      "path": "examples/RAW/GSM6425155_Red.idat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "249c9452e92873e3783e124aa23695662bb048dc",
+      "size": 13687006,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/249c9452e92873e3783e124aa23695662bb048dc"
+    },
+    {
+      "path": "examples/RAW/GSM6425157_Grn.idat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fd3a3341ad6c2dc5a8d9a4f2337284815e6a07d2",
+      "size": 13687006,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/fd3a3341ad6c2dc5a8d9a4f2337284815e6a07d2"
+    },
+    {
+      "path": "examples/RAW/GSM6425157_Red.idat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a52b35ccd61b6ee547c3503b5ba596aead0a0353",
+      "size": 13687006,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/a52b35ccd61b6ee547c3503b5ba596aead0a0353"
+    },
+    {
+      "path": "examples/RAW/GSM6425173_Grn.idat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "43bbb0d073d9cf8dc3e1e7b544ef286c6e4f0393",
+      "size": 13677926,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/43bbb0d073d9cf8dc3e1e7b544ef286c6e4f0393"
+    },
+    {
+      "path": "examples/RAW/GSM6425173_Red.idat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad0bc3c919f541cb9d99904c30e64776cbd31745",
+      "size": 13677926,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/ad0bc3c919f541cb9d99904c30e64776cbd31745"
+    },
+    {
+      "path": "examples/RAW/GSM6425633_Grn.idat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "44b905482455dfe3779f61e266c8bd6ad913df0a",
+      "size": 13676263,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/44b905482455dfe3779f61e266c8bd6ad913df0a"
+    },
+    {
+      "path": "examples/RAW/GSM6425633_Red.idat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d7b6f07cecc0e5a3e6690cce26fcfc6266bf89c",
+      "size": 13676263,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/3d7b6f07cecc0e5a3e6690cce26fcfc6266bf89c"
+    },
+    {
+      "path": "examples/RAW/GSM6425989_Grn.idat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "771620d0dd4ce1f3b041b9fb4c65359590e8b6e6",
+      "size": 13676258,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/771620d0dd4ce1f3b041b9fb4c65359590e8b6e6"
+    },
+    {
+      "path": "examples/RAW/GSM6425989_Red.idat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "56c24e3fc416ce621640aac3f624df52930be513",
+      "size": 13676258,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/56c24e3fc416ce621640aac3f624df52930be513"
+    },
+    {
+      "path": "examples/RAW/GSM6426061_Grn.idat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "28afe97863c16a0e5eb0eb4926d69c55051ac8fa",
+      "size": 13676273,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/28afe97863c16a0e5eb0eb4926d69c55051ac8fa"
+    },
+    {
+      "path": "examples/RAW/GSM6426061_Red.idat",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "edba3ed37d34652eb6dc9c8c128d6cc2d12c3e35",
+      "size": 13676273,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/edba3ed37d34652eb6dc9c8c128d6cc2d12c3e35"
+    },
+    {
+      "path": "examples/input_data",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "eb34f9e3f60099cf3069a09bd4cddb81c733d323",
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/trees/eb34f9e3f60099cf3069a09bd4cddb81c733d323"
+    },
+    {
+      "path": "examples/input_data/Beta_values.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bd842ff0e53e0aa2b0a09e5a5a46a246077a98e8",
+      "size": 54616302,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/bd842ff0e53e0aa2b0a09e5a5a46a246077a98e8"
+    },
+    {
+      "path": "examples/test_meta.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "26136e5652f269a41e4090a48b71f438b7a8f032",
+      "size": 143,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/26136e5652f269a41e4090a48b71f438b7a8f032"
+    },
+    {
+      "path": "models",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ce707d93b847fb3d9aaa9db023b812a28ed2000e",
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/trees/ce707d93b847fb3d9aaa9db023b812a28ed2000e"
+    },
+    {
+      "path": "models/CT.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dd72bb60d5b69ca0bfeb6bcb0e61f95b99e5bb33",
+      "size": 4881,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/dd72bb60d5b69ca0bfeb6bcb0e61f95b99e5bb33"
+    },
+    {
+      "path": "models/FC.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c858aa992666820bca2450fc1397ad75e0cf617",
+      "size": 24917,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/2c858aa992666820bca2450fc1397ad75e0cf617"
+    },
+    {
+      "path": "raw_process",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1f76d5d7691a43bb3bb5eb52b1f6d9ba7bcbe2a3",
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/trees/1f76d5d7691a43bb3bb5eb52b1f6d9ba7bcbe2a3"
+    },
+    {
+      "path": "raw_process/idat_process.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0ae1670da0d13d357a4972a3493f17de08b88586",
+      "size": 1350,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/0ae1670da0d13d357a4972a3493f17de08b88586"
+    },
+    {
+      "path": "raw_process/install_pkgs.R",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "23908994181be2bd23f41ee1f041b79a67bf3865",
+      "size": 705,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/23908994181be2bd23f41ee1f041b79a67bf3865"
+    },
+    {
+      "path": "raw_process/verify_version.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9a1094603a21bb7555f707370ccbe6ebb075c3c0",
+      "size": 940,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/9a1094603a21bb7555f707370ccbe6ebb075c3c0"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2231abdc822c0fdf476823f4d202c4f3affb4f94",
+      "size": 140,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/2231abdc822c0fdf476823f4d202c4f3affb4f94"
+    },
+    {
+      "path": "train_dataset",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "78f2dba7a6db8dc4bb171081a991c7901b99b210",
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/trees/78f2dba7a6db8dc4bb171081a991c7901b99b210"
+    },
+    {
+      "path": "train_dataset/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "efbfab13f5272bcf3f3dba45ebda21638fd57f5b",
+      "size": 51,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/efbfab13f5272bcf3f3dba45ebda21638fd57f5b"
+    },
+    {
+      "path": "utils",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "69a4417ac6e23129de9ac541cbe8f43cfa570c80",
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/trees/69a4417ac6e23129de9ac541cbe8f43cfa570c80"
+    },
+    {
+      "path": "utils/.DS_Store",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a9766ab7fb1074260f02ff6eb717d9600862e77b",
+      "size": 6148,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/a9766ab7fb1074260f02ff6eb717d9600862e77b"
+    },
+    {
+      "path": "utils/common_utils.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "10bd4b56778eff78a82273f6dcac2ab5eea6cac8",
+      "size": 16590,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/10bd4b56778eff78a82273f6dcac2ab5eea6cac8"
+    },
+    {
+      "path": "utils/dataload_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "abf7aceca35d1156a2e21c967e5c70e722107a09",
+      "size": 9154,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/abf7aceca35d1156a2e21c967e5c70e722107a09"
+    },
+    {
+      "path": "utils/dataprocess_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1811511d8768006c4fdade2658b88d70de0d8985",
+      "size": 18304,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/1811511d8768006c4fdade2658b88d70de0d8985"
+    },
+    {
+      "path": "utils/evaluate_helper.py",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "8ddca39c79abf25992b68fab167ccdeeecb9a947",
+      "size": 5731,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/8ddca39c79abf25992b68fab167ccdeeecb9a947"
+    },
+    {
+      "path": "utils/file_utils.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "824571b0e6d89855416a80c9202e24ae494d69a5",
+      "size": 1761,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/824571b0e6d89855416a80c9202e24ae494d69a5"
+    },
+    {
+      "path": "utils/model_helper.py",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "518298c2fa128e2d0708d19468633e5531baec28",
+      "size": 4133,
+      "url": "https://api.github.com/repos/Drizzle-Zhang/MAPLE/git/blobs/518298c2fa128e2d0708d19468633e5531baec28"
+    }
+  ],
+  "truncated": false
+}

@@ -1,0 +1,13 @@
+{
+  "note": "Immutable biological mapping and public pretrained checkpoint only. No historical fitted experiment, feature cache or predictions reused.",
+  "assets": [
+    {
+      "target": "bioco_comparison/weights/tabpfn-v2-classifier-finetuned-zk73skhh.ckpt",
+      "sha256": "cf8c519c01eaf1613ee91239006d57b1c806ff5f23ac1aeb1315ba1015210e49"
+    },
+    {
+      "target": "server/resources/region_cpg_mean_map.npz",
+      "sha256": "2284fc187fa5192dd63cdb45ebbd0064619722c2a6681e7a8275893dd997e532"
+    }
+  ]
+}

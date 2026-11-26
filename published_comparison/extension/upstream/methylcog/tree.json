@@ -1,0 +1,261 @@
+{
+  "sha": "c2cbc456b937db65dd9faca5f65aa1e6d1f2e742",
+  "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/trees/c2cbc456b937db65dd9faca5f65aa1e6d1f2e742",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41747cae565302871e9680a2619e3935d29c24b3",
+      "size": 1062,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/41747cae565302871e9680a2619e3935d29c24b3"
+    },
+    {
+      "path": "CITATION.cff",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4133ab6f38126d15c84dd5d61df95318adef3559",
+      "size": 1183,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/4133ab6f38126d15c84dd5d61df95318adef3559"
+    },
+    {
+      "path": "LICENSE",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "41f4fa6066812ae96338d563cfe8f0ffb4400b0a",
+      "size": 1074,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/41f4fa6066812ae96338d563cfe8f0ffb4400b0a"
+    },
+    {
+      "path": "R",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "69da12a9582e7907f73fbb976d3cddc60a34a484",
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/trees/69da12a9582e7907f73fbb976d3cddc60a34a484"
+    },
+    {
+      "path": "R/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ec594881a6511712aad0df858238383cabead87d",
+      "size": 186,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/ec594881a6511712aad0df858238383cabead87d"
+    },
+    {
+      "path": "R/score_methylcog.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af4da0576cca3fa6587cee9ff47baa43a4e6c11a",
+      "size": 4950,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/af4da0576cca3fa6587cee9ff47baa43a4e6c11a"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4d6e09f0704f027fa8320ba5864d0454496392e2",
+      "size": 3151,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/4d6e09f0704f027fa8320ba5864d0454496392e2"
+    },
+    {
+      "path": "data_availability.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4ef90c42c33f39f1645fca2249a27b5502436093",
+      "size": 1202,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/4ef90c42c33f39f1645fca2249a27b5502436093"
+    },
+    {
+      "path": "examples",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "cdc4ef723ba859fcefb9110aafd47c59cd88c530",
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/trees/cdc4ef723ba859fcefb9110aafd47c59cd88c530"
+    },
+    {
+      "path": "examples/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fe1213f645d60a9e4965fdf59218ffb20b5b39da",
+      "size": 202,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/fe1213f645d60a9e4965fdf59218ffb20b5b39da"
+    },
+    {
+      "path": "examples/example_score_methylcog.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed7480678ed7d916b09ab2772ccf6c7cd91fd2fd",
+      "size": 1479,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/ed7480678ed7d916b09ab2772ccf6c7cd91fd2fd"
+    },
+    {
+      "path": "examples/examples",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "914ba0f1663ff89605425154ffaa7d88ef06ca8e",
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/trees/914ba0f1663ff89605425154ffaa7d88ef06ca8e"
+    },
+    {
+      "path": "examples/examples/examples",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "835cdef908231025c03706980dc5c3fd0cb2ff29",
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/trees/835cdef908231025c03706980dc5c3fd0cb2ff29"
+    },
+    {
+      "path": "examples/examples/examples/example_score_methylcog.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b1bce7ec5f89b4449f3f21f99a2318c6c8f36c70",
+      "size": 1122,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/b1bce7ec5f89b4449f3f21f99a2318c6c8f36c70"
+    },
+    {
+      "path": "examples/expected_output.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6cca3c42d1360d3df72beb659c80b6a848510883",
+      "size": 383,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/6cca3c42d1360d3df72beb659c80b6a848510883"
+    },
+    {
+      "path": "examples/synthetic_beta_values.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2ba61fdf1f6ab0884fdd6d8820f54a93a9e9199",
+      "size": 3270,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/d2ba61fdf1f6ab0884fdd6d8820f54a93a9e9199"
+    },
+    {
+      "path": "inst",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "25307cead9c9251676dcc9ff63262a12c43a64a6",
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/trees/25307cead9c9251676dcc9ff63262a12c43a64a6"
+    },
+    {
+      "path": "inst/extdata",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9bfa622237adea10c3350f29bd0a6f157a2d2525",
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/trees/9bfa622237adea10c3350f29bd0a6f157a2d2525"
+    },
+    {
+      "path": "inst/extdata/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17f2762a001d674743c785698faaa318ea443766",
+      "size": 197,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/17f2762a001d674743c785698faaa318ea443766"
+    },
+    {
+      "path": "inst/extdata/methylcog_29cpg_weights.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3d45a4f8f7b4ed4290aaae79daaa9603a92d34e4",
+      "size": 717,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/3d45a4f8f7b4ed4290aaae79daaa9603a92d34e4"
+    },
+    {
+      "path": "inst/extdata/methylcog_scaling_parameters.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e667f998842a08893ccf84a56c51d01a34c9bc3",
+      "size": 1072,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/9e667f998842a08893ccf84a56c51d01a34c9bc3"
+    },
+    {
+      "path": "inst/extdata/methylcog_score_scalers.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3cf205d121cb25b739288868ffad36d252377d1e",
+      "size": 42,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/3cf205d121cb25b739288868ffad36d252377d1e"
+    },
+    {
+      "path": "metadata",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3724aa6163045bed92e270f934da752137a71c81",
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/trees/3724aa6163045bed92e270f934da752137a71c81"
+    },
+    {
+      "path": "metadata/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c64c0186cff45a60fe774b2b4cfa37fba6f8924b",
+      "size": 515,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/c64c0186cff45a60fe774b2b4cfa37fba6f8924b"
+    },
+    {
+      "path": "metadata/analysis_manifest.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2659d03a61c5b3311b056612b4b95f38f98f2121",
+      "size": 3587,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/2659d03a61c5b3311b056612b4b95f38f98f2121"
+    },
+    {
+      "path": "metadata/dataset_metadata.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c0ef6bac3855d2952b2c0e3b9cdbd20641197390",
+      "size": 1828,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/c0ef6bac3855d2952b2c0e3b9cdbd20641197390"
+    },
+    {
+      "path": "metadata/metadata",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f5f8ddae47f20967167ad19574aed90dd629e614",
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/trees/f5f8ddae47f20967167ad19574aed90dd629e614"
+    },
+    {
+      "path": "metadata/metadata/variable_dictionary.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "09a58571ce705880b989ccd934909c8e1cfacbfa",
+      "size": 3266,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/09a58571ce705880b989ccd934909c8e1cfacbfa"
+    },
+    {
+      "path": "metadata/software_versions.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9046085845761fb7193f1984957b6b191610ccf7",
+      "size": 726,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/9046085845761fb7193f1984957b6b191610ccf7"
+    },
+    {
+      "path": "scripts",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "f7d514ecb4222683e484a705840dc2b0784c3126",
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/trees/f7d514ecb4222683e484a705840dc2b0784c3126"
+    },
+    {
+      "path": "scripts/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f6cee187c139bdb58b4a2e323b65c15a576f4ff",
+      "size": 657,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/6f6cee187c139bdb58b4a2e323b65c15a576f4ff"
+    },
+    {
+      "path": "supplementary",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bbcc6bc43d9904e2687f3d68e88860071a9cdae7",
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/trees/bbcc6bc43d9904e2687f3d68e88860071a9cdae7"
+    },
+    {
+      "path": "supplementary/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "04573d1126093cab28c4117a89d0dad79f5cdaab",
+      "size": 262,
+      "url": "https://api.github.com/repos/dos-arch-source/methylcog/git/blobs/04573d1126093cab28c4117a89d0dad79f5cdaab"
+    }
+  ],
+  "truncated": false
+}

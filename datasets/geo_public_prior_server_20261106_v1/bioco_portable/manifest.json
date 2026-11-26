@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "data_revision": "geo_public_v1",
+  "input_scope": "geo_public",
+  "patients": 543,
+  "regions": 33502,
+  "cohort_counts": {
+    "GSE144858": {
+      "0": 89,
+      "1": 83
+    },
+    "GSE153712": {
+      "0": 247,
+      "1": 124
+    }
+  },
+  "region_input_policy": "canonical_bioco_portable_geo_rows",
+  "provenance": {
+    "operation": "Exact GEO row subset; shared region order and graph inputs unchanged; no refitting",
+    "source_manifest_sha256": "74cc6a327e73882cedd1485dec5126d19d9570d4eac080ca796fad86c7578117",
+    "source_patients_sha256": "2b2760b66273691e0572f073923ad5f47c35ad22615fb11814d4c68206f9bfb1",
+    "source_regions_sha256": "87f26618b0bb4199b567264d078a7dc60249d4e65d4473bb1681a31d313facff",
+    "inherited_prior_note": "Upstream graph priors and preprocessing retained; no new independence or graph acceptance claim."
+  },
+  "files": {
+    "patients.csv": "fa78f8ca750313e168c6bcda43cad8802f4b9d58499c45b2d6435efcfea99e2e",
+    "region_names.npy": "545c2313b6cf6d7411476ea5d2090da38b131a4a9c0bed4041a8f0ff81487926",
+    "regions.npy": "1f88dff53b386be0bab492f1c2daecf4195e4e0ebfc0e4f684b4c028a9cf7ff3",
+    "results/relational_multiscale_complete/graph/hyperedge_embeddings.npz": "9878fb6ccd595010b3332e5bfe4e553add61f4931529d0750d791b693f2fc53d",
+    "work/relational_multiscale_complete/knowledge_base/integrated_v1/edges_gene_pathway_leaf.tsv": "eb15ec365c5bdc7f80dee30e451f54a7f9cdfab1e7f54d1ddbcdf7aa9be96617",
+    "work/relational_multiscale_complete/knowledge_base/integrated_v1/gene_xref.tsv": "5f8a50f71445ff2db2a03a069cecec4d5423491b3b42c913fd1ad912b13e49b7"
+  },
+  "inherited_graph_prior": {
+    "name": "prior_server_20261106_v1",
+    "checkpoint_sha256": "1afd2d2646f01b30e088b24f522d345b6a9ecb20fc3d89efbb9d5d67934dc301",
+    "embedding_sha256": "9878fb6ccd595010b3332e5bfe4e553add61f4931529d0750d791b693f2fc53d",
+    "note": "Exact frozen graph inputs inherited from the source package; no new graph training or acceptance."
+  }
+}

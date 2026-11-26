@@ -1,0 +1,206 @@
+[
+  {
+    "sample_id": "200223270014_R03C01",
+    "RID": 4566,
+    "Edate": "2014-04-07",
+    "original_diagnosis": "CN",
+    "corrected_diagnosis": "MCI"
+  },
+  {
+    "sample_id": "200240850052_R02C01",
+    "RID": 680,
+    "Edate": "2013-07-09",
+    "original_diagnosis": "CN",
+    "corrected_diagnosis": "MCI",
+    "technical_replicate_sample_ids": [
+      "200298840047_R07C01"
+    ]
+  },
+  {
+    "sample_id": "200240850056_R03C01",
+    "RID": 106,
+    "Edate": "2013-01-22",
+    "original_diagnosis": "CN",
+    "corrected_diagnosis": "MCI",
+    "technical_replicate_sample_ids": [
+      "200298840088_R01C01"
+    ]
+  },
+  {
+    "sample_id": "200240850056_R06C01",
+    "RID": 106,
+    "Edate": "2011-01-24",
+    "original_diagnosis": "CN",
+    "corrected_diagnosis": "MCI",
+    "technical_replicate_sample_ids": [
+      "201046290061_R02C01"
+    ]
+  },
+  {
+    "sample_id": "200240850056_R07C01",
+    "RID": 106,
+    "Edate": "2014-01-28",
+    "original_diagnosis": "CN",
+    "corrected_diagnosis": "MCI",
+    "technical_replicate_sample_ids": [
+      "200298840005_R08C01"
+    ]
+  },
+  {
+    "sample_id": "200240850088_R03C01",
+    "RID": 171,
+    "Edate": "2013-04-10",
+    "original_diagnosis": "CN",
+    "corrected_diagnosis": "MCI"
+  },
+  {
+    "sample_id": "200240850102_R02C01",
+    "RID": 4507,
+    "Edate": "2012-02-14",
+    "original_diagnosis": "AD",
+    "corrected_diagnosis": "MCI"
+  },
+  {
+    "sample_id": "200240850102_R05C01",
+    "RID": 4507,
+    "Edate": "2013-03-25",
+    "original_diagnosis": "AD",
+    "corrected_diagnosis": "MCI"
+  },
+  {
+    "sample_id": "200240850104_R02C01",
+    "RID": 520,
+    "Edate": "2013-01-31",
+    "original_diagnosis": "CN",
+    "corrected_diagnosis": "MCI"
+  },
+  {
+    "sample_id": "200240850105_R01C01",
+    "RID": 4638,
+    "Edate": "2015-06-29",
+    "original_diagnosis": "CN",
+    "corrected_diagnosis": "MCI"
+  },
+  {
+    "sample_id": "200240850143_R01C01",
+    "RID": 4225,
+    "Edate": "2013-10-10",
+    "original_diagnosis": "AD",
+    "corrected_diagnosis": "CN"
+  },
+  {
+    "sample_id": "200240850143_R04C01",
+    "RID": 4225,
+    "Edate": "2011-10-04",
+    "original_diagnosis": "AD",
+    "corrected_diagnosis": "CN"
+  },
+  {
+    "sample_id": "200240850143_R05C01",
+    "RID": 4225,
+    "Edate": "2012-10-11",
+    "original_diagnosis": "AD",
+    "corrected_diagnosis": "CN"
+  },
+  {
+    "sample_id": "200240850180_R03C01",
+    "RID": 4214,
+    "Edate": "2012-10-01",
+    "original_diagnosis": "CN",
+    "corrected_diagnosis": "MCI"
+  },
+  {
+    "sample_id": "200240850197_R02C01",
+    "RID": 4404,
+    "Edate": "2012-01-26",
+    "original_diagnosis": "AD",
+    "corrected_diagnosis": "MCI"
+  },
+  {
+    "sample_id": "200242590081_R01C01",
+    "RID": 4262,
+    "Edate": "2013-10-24",
+    "original_diagnosis": "CN",
+    "corrected_diagnosis": "MCI"
+  },
+  {
+    "sample_id": "200298840040_R01C01",
+    "RID": 4659,
+    "Edate": "2014-04-17",
+    "original_diagnosis": "AD",
+    "corrected_diagnosis": "MCI"
+  },
+  {
+    "sample_id": "200298840057_R07C01",
+    "RID": 5273,
+    "Edate": "2014-02-19",
+    "original_diagnosis": "CN",
+    "corrected_diagnosis": "MCI"
+  },
+  {
+    "sample_id": "200298840088_R02C01",
+    "RID": 106,
+    "Edate": "2012-01-25",
+    "original_diagnosis": "CN",
+    "corrected_diagnosis": "MCI",
+    "technical_replicate_sample_ids": [
+      "200240850056_R08C01"
+    ]
+  },
+  {
+    "sample_id": "200325580046_R05C01",
+    "RID": 741,
+    "Edate": "2015-08-14",
+    "original_diagnosis": "CN",
+    "corrected_diagnosis": "MCI"
+  },
+  {
+    "sample_id": "200325580059_R02C01",
+    "RID": 843,
+    "Edate": "2011-11-03",
+    "original_diagnosis": "CN",
+    "corrected_diagnosis": "MCI"
+  },
+  {
+    "sample_id": "200325580059_R04C01",
+    "RID": 843,
+    "Edate": "2012-11-15",
+    "original_diagnosis": "CN",
+    "corrected_diagnosis": "MCI"
+  },
+  {
+    "sample_id": "200325580059_R05C01",
+    "RID": 843,
+    "Edate": "2010-11-04",
+    "original_diagnosis": "CN",
+    "corrected_diagnosis": "MCI"
+  },
+  {
+    "sample_id": "200325580064_R08C01",
+    "RID": 4337,
+    "Edate": "2012-11-07",
+    "original_diagnosis": "CN",
+    "corrected_diagnosis": "MCI"
+  },
+  {
+    "sample_id": "200325580065_R04C01",
+    "RID": 984,
+    "Edate": "2013-12-18",
+    "original_diagnosis": "CN",
+    "corrected_diagnosis": "AD"
+  },
+  {
+    "sample_id": "200325580070_R04C01",
+    "RID": 842,
+    "Edate": "2012-10-31",
+    "original_diagnosis": "CN",
+    "corrected_diagnosis": "MCI"
+  },
+  {
+    "sample_id": "200340580139_R07C01",
+    "RID": 4430,
+    "Edate": "2012-02-15",
+    "original_diagnosis": "AD",
+    "corrected_diagnosis": "MCI"
+  }
+]

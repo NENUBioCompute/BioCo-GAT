@@ -1,0 +1,121 @@
+{
+  "source_project": "D:\\Python Projects\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete",
+  "modules": [
+    {
+      "source": "D:\\Python Projects\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\src\\rhbio\\__init__.py",
+      "source_sha256": "e27df9bb9dda9d2b6ade2f4b09cb814f3cc45f560882130494d505e45eda13f0",
+      "integrated": "graph_stage/src/rhbio/__init__.py",
+      "modified": false
+    },
+    {
+      "source": "D:\\Python Projects\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\src\\rhbio\\adapt.py",
+      "source_sha256": "93cbc10dedbc6c9902cfd582320a829907e16782e8ff9b1c5207c396ad19747e",
+      "integrated": "graph_stage/src/rhbio/adapt.py",
+      "modified": false
+    },
+    {
+      "source": "D:\\Python Projects\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\src\\rhbio\\biology.py",
+      "source_sha256": "77c9d0dc1edde95ca95aa9eac20d0f0694c33aca811f30ac86c3bb48a4ec548c",
+      "integrated": "graph_stage/src/rhbio/biology.py",
+      "modified": false
+    },
+    {
+      "source": "D:\\Python Projects\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\src\\rhbio\\config.py",
+      "source_sha256": "03d86499e35f6669f1a15372792b7e566f154a3a08a2c8cc1aa61ddebb7ba175",
+      "integrated": "graph_stage/src/rhbio/config.py",
+      "modified": false
+    },
+    {
+      "source": "D:\\Python Projects\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\src\\rhbio\\diagnostics.py",
+      "source_sha256": "e86189561195eb871834c136cf51c80f0842ff137a6e482ba747e9ca0223ac84",
+      "integrated": "graph_stage/src/rhbio/diagnostics.py",
+      "modified": false
+    },
+    {
+      "source": "D:\\Python Projects\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\src\\rhbio\\evaluation.py",
+      "source_sha256": "3644e291396ea96f167dfe915b82a7709191d78d248e493efc68bcc7c9042741",
+      "integrated": "graph_stage/src/rhbio/evaluation.py",
+      "modified": false
+    },
+    {
+      "source": "D:\\Python Projects\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\src\\rhbio\\export.py",
+      "source_sha256": "fb54c10c58565587e350e900662f1fdf52a36e1053f4d84c62da1f9aaddabbab",
+      "integrated": "graph_stage/src/rhbio/export.py",
+      "modified": false
+    },
+    {
+      "source": "D:\\Python Projects\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\src\\rhbio\\gate.py",
+      "source_sha256": "21e22ac19983299c4bf5562115debe796be69262dfefa5c3a97a38b50007d571",
+      "integrated": "graph_stage/src/rhbio/gate.py",
+      "modified": false
+    },
+    {
+      "source": "D:\\Python Projects\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\src\\rhbio\\graph.py",
+      "source_sha256": "0f30ef8078ad1107e352671c9b804e958ffaa925a1f1d3c5cfadb950a1c3c516",
+      "integrated": "graph_stage/src/rhbio/graph.py",
+      "modified": true
+    },
+    {
+      "source": "D:\\Python Projects\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\src\\rhbio\\io.py",
+      "source_sha256": "9cb1f83a6f91ae07ccae5a18005137282dd8b7734a50564403b97e10aa26d6d7",
+      "integrated": "graph_stage/src/rhbio/io.py",
+      "modified": false
+    },
+    {
+      "source": "D:\\Python Projects\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\src\\rhbio\\metrics.py",
+      "source_sha256": "c540d1e1f3ffcf4119d945052e779620c9c2e22c63a6548dddaaf6182fc45d34",
+      "integrated": "graph_stage/src/rhbio/metrics.py",
+      "modified": false
+    },
+    {
+      "source": "D:\\Python Projects\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\src\\rhbio\\model.py",
+      "source_sha256": "2bf91241d3febbf89fd21affc539fd1c075fd5483b4283c48c1a8cfaf9b68453",
+      "integrated": "graph_stage/src/rhbio/model.py",
+      "modified": false
+    },
+    {
+      "source": "D:\\Python Projects\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\src\\rhbio\\objectives.py",
+      "source_sha256": "78fa79d8c38d2563d190cf14892607b8af5c06ee0efae28f214a28457f15b399",
+      "integrated": "graph_stage/src/rhbio/objectives.py",
+      "modified": false
+    },
+    {
+      "source": "D:\\Python Projects\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\src\\rhbio\\split.py",
+      "source_sha256": "627808da7af186ce44d638a5dc4e4623f7f51562d3a6638c2848a76d34a55a67",
+      "integrated": "graph_stage/src/rhbio/split.py",
+      "modified": true
+    },
+    {
+      "source": "D:\\Python Projects\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\src\\rhbio\\trainer.py",
+      "source_sha256": "a2fa0324a4836d3f122ae8ad49e10a73d55da0400c47ec7140bf1b81d0bd57bf",
+      "integrated": "graph_stage/src/rhbio/trainer.py",
+      "modified": false
+    },
+    {
+      "source": "D:\\Python Projects\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\src\\rhbio\\utils.py",
+      "source_sha256": "78e4513cb1be3392d9918a8dd57dead37a1eb0dfa2b899bc5ff6672cc9332054",
+      "integrated": "graph_stage/src/rhbio/utils.py",
+      "modified": false
+    },
+    {
+      "source": "D:\\Python Projects\\PriorHG_AD\\scripts\\08_build_prior_knowledgebase.py",
+      "source_sha256": "24f4391f6971a6af43cf75f66b75324cd9f7a3991417a838e424f0c5a5392926",
+      "integrated": "graph_stage/vendor/knowledgebase.py",
+      "modified": false
+    },
+    {
+      "source": "D:\\Python Projects\\PriorHG_AD\\scripts\\09_build_multirel_hypergraph.py",
+      "source_sha256": "ce73f8ab9d216c6f4d7b4b418801b053b68e37afca9cc612bffdb82d3a4f123d",
+      "integrated": "graph_stage/vendor/hypergraph.py",
+      "modified": false
+    }
+  ],
+  "changes": [
+    "Added graph-only orchestration, independent acceptance and release publishing.",
+    "Negative membership pairs are unique within and across train/validation/test.",
+    "Removed misleading inactive minibatch/neighbor parameters: upstream trainer is full-graph."
+  ],
+  "raw_input_origin": "D:\\Python Projects\\code\\PriorHG_AD\\knowledge_base\\harmonized",
+  "incomplete_source_tables_excluded": true,
+  "historical_embedding_reproduction_claimed": false
+}

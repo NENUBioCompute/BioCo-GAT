@@ -1,0 +1,8 @@
+# Install the PyTorch build appropriate for your device first.
+-r ../bioco_comparison/requirements-core.txt
+-r ../bioco_comparison/requirements-report.txt
+-r ../graph_stage/requirements.txt
+plotly>=5,<7
+requests>=2.31,<3
+openpyxl>=3.1,<4
+tzdata>=2024.1

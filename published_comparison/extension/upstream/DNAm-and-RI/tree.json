@@ -1,0 +1,253 @@
+{
+  "sha": "2f00a40e6f4ea6a804026c7b7ae72690f65283e2",
+  "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/trees/2f00a40e6f4ea6a804026c7b7ae72690f65283e2",
+  "tree": [
+    {
+      "path": ".gitattributes",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dfe0770424b2a19faf507a501ebfc23be8f54e7b",
+      "size": 66,
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/blobs/dfe0770424b2a19faf507a501ebfc23be8f54e7b"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0471329aa76bb254afb42deb04a6e908fc05eb1c",
+      "size": 9879,
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/blobs/0471329aa76bb254afb42deb04a6e908fc05eb1c"
+    },
+    {
+      "path": "code",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "67e2cb97c5279f71ef028172d3a160b4fac5eb2d",
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/trees/67e2cb97c5279f71ef028172d3a160b4fac5eb2d"
+    },
+    {
+      "path": "code/00_utility",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "add2ecac9ffa3495ec2ccfcc9cd9e44a305f310c",
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/trees/add2ecac9ffa3495ec2ccfcc9cd9e44a305f310c"
+    },
+    {
+      "path": "code/00_utility/annotation.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "669a917927075c8837913d17afe7d830b7145151",
+      "size": 7101,
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/blobs/669a917927075c8837913d17afe7d830b7145151"
+    },
+    {
+      "path": "code/00_utility/cpg_test.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c77fb646abde34560292d860440ede73335b212b",
+      "size": 7123,
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/blobs/c77fb646abde34560292d860440ede73335b212b"
+    },
+    {
+      "path": "code/00_utility/mrs.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fa2cf532d6840a4dec029865ca2042093f0b3a82",
+      "size": 4102,
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/blobs/fa2cf532d6840a4dec029865ca2042093f0b3a82"
+    },
+    {
+      "path": "code/00_utility/pathway_fn.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "78f11fd6882371ce06b37feb7a3459ce74fcc031",
+      "size": 5748,
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/blobs/78f11fd6882371ce06b37feb7a3459ce74fcc031"
+    },
+    {
+      "path": "code/00_utility/plot.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9ae55d2018c3d40c9e89604a31faef3a4afa55e",
+      "size": 6269,
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/blobs/d9ae55d2018c3d40c9e89604a31faef3a4afa55e"
+    },
+    {
+      "path": "code/00_utility/session_info.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9e870ce9062c0cd3c03460360ad7a1cc22032b2f",
+      "size": 2006,
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/blobs/9e870ce9062c0cd3c03460360ad7a1cc22032b2f"
+    },
+    {
+      "path": "code/01_preprocessing",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "d4520c1ad8422609aa7efc84c654e760f4a9dc07",
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/trees/d4520c1ad8422609aa7efc84c654e760f4a9dc07"
+    },
+    {
+      "path": "code/01_preprocessing/.Rhistory",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "code/01_preprocessing/01_read_methyl_data.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1c15b69bbcd6aaca1a2533ac6b55ed0627d30739",
+      "size": 3985,
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/blobs/1c15b69bbcd6aaca1a2533ac6b55ed0627d30739"
+    },
+    {
+      "path": "code/01_preprocessing/02_preprocess.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dcdf50e0fc8bd6a274edf1bb66e0fd617f555225",
+      "size": 19437,
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/blobs/dcdf50e0fc8bd6a274edf1bb66e0fd617f555225"
+    },
+    {
+      "path": "code/02_resilience",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "78761dd57cd3e9f18f09819537f497c4a55233ad",
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/trees/78761dd57cd3e9f18f09819537f497c4a55233ad"
+    },
+    {
+      "path": "code/02_resilience/.Rhistory",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5bf053779e922e344ae1f3afa281e219c80128fb",
+      "size": 9516,
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/blobs/5bf053779e922e344ae1f3afa281e219c80128fb"
+    },
+    {
+      "path": "code/02_resilience/manhattan_plot.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e9767f0dce37a79a47c7b01b03b447ac8bd825d0",
+      "size": 2024,
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/blobs/e9767f0dce37a79a47c7b01b03b447ac8bd825d0"
+    },
+    {
+      "path": "code/02_resilience/resilience_cn.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "167ecdb5ae20763311ace9a109dae1a620e574d6",
+      "size": 4794,
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/blobs/167ecdb5ae20763311ace9a109dae1a620e574d6"
+    },
+    {
+      "path": "code/02_resilience/resilience_mci.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f961660a8c99c6dada79c9db4067bb7f4f296b33",
+      "size": 5218,
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/blobs/f961660a8c99c6dada79c9db4067bb7f4f296b33"
+    },
+    {
+      "path": "code/02_resilience/resilience_model.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ac801bf8a084c0b333bc124e0f756ede9b355ef",
+      "size": 5472,
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/blobs/9ac801bf8a084c0b333bc124e0f756ede9b355ef"
+    },
+    {
+      "path": "code/03_combp",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "733109186bc6beadf00408d4053c3c6cc65072e2",
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/trees/733109186bc6beadf00408d4053c3c6cc65072e2"
+    },
+    {
+      "path": "code/03_combp/annotation.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a5d1ae46c71050fb0ba6ddb42ca020d822588f61",
+      "size": 10039,
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/blobs/a5d1ae46c71050fb0ba6ddb42ca020d822588f61"
+    },
+    {
+      "path": "code/04_pathway_analysis",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e2cf640ed14b751f61ec5a5a814b171e733e929b",
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/trees/e2cf640ed14b751f61ec5a5a814b171e733e929b"
+    },
+    {
+      "path": "code/04_pathway_analysis/pathway.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8f0c08c358267f6768d3d62d1712008cf187b84d",
+      "size": 2583,
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/blobs/8f0c08c358267f6768d3d62d1712008cf187b84d"
+    },
+    {
+      "path": "code/05_check_overlap",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fd8d7b9e73d9f4f3b006809f6489501537462b58",
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/trees/fd8d7b9e73d9f4f3b006809f6489501537462b58"
+    },
+    {
+      "path": "code/05_check_overlap/check_overlap.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bfc546c90e5d6124bca0f67733a54335139cf020",
+      "size": 5791,
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/blobs/bfc546c90e5d6124bca0f67733a54335139cf020"
+    },
+    {
+      "path": "code/06_brain_blood_corr",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e00e12ed47d4ac213521f71bceba8de7c4258624",
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/trees/e00e12ed47d4ac213521f71bceba8de7c4258624"
+    },
+    {
+      "path": "code/06_brain_blood_corr/brain_blood_corr.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "759a816514f16272e89345982fdbe571bc241027",
+      "size": 7617,
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/blobs/759a816514f16272e89345982fdbe571bc241027"
+    },
+    {
+      "path": "code/07_mqtl",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ad19639fd84a3f4dad5fc013b922ca996f48827c",
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/trees/ad19639fd84a3f4dad5fc013b922ca996f48827c"
+    },
+    {
+      "path": "code/07_mqtl/coloc_code_mQTL_gwasBellenguez.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e76c5f586f14cc4efeff1905ecefec920c4bfbb6",
+      "size": 3261,
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/blobs/e76c5f586f14cc4efeff1905ecefec920c4bfbb6"
+    },
+    {
+      "path": "code/08_mrs",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b700948fb0b4ce34bb6865951f3c3b2ae32ba9c9",
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/trees/b700948fb0b4ce34bb6865951f3c3b2ae32ba9c9"
+    },
+    {
+      "path": "code/08_mrs/mrs.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c4eede85a196d0ad05a60cb2f5c1dd7923b83d6f",
+      "size": 5080,
+      "url": "https://api.github.com/repos/TransBioInfoLab/DNAm-and-RI/git/blobs/c4eede85a196d0ad05a60cb2f5c1dd7923b83d6f"
+    }
+  ],
+  "truncated": false
+}

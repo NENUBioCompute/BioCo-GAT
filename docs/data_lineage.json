@@ -1,0 +1,1587 @@
+{
+  "schema_version": 1,
+  "audit_date": "2026-11-04",
+  "project_root": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT",
+  "scope": "Static dependency and provenance audit; no data regeneration or model refitting",
+  "active_region_policy": "general_comparison_bioco_portable",
+  "nodes": [
+    {
+      "id": "patient_raw",
+      "title": "患者原始甲基化与表型",
+      "type": "external_resource",
+      "files": [],
+      "parents": [],
+      "processors": [],
+      "evidence": "historical_declared_origin",
+      "note": "原始文件未随本包完整携带；未找到当前项目完整下载入口。下载事件及版本未逐一核验。",
+      "alternative_parents": false
+    },
+    {
+      "id": "processed_beta",
+      "title": "历史处理后beta/细胞/表型",
+      "type": "processed_external",
+      "files": [],
+      "parents": [
+        "patient_raw"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\methylation_combatmet_project\\data_preprocessing\\00_unpack_raw_tar.R",
+          "scope": "historical_external_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\methylation_combatmet_project\\data_preprocessing\\01_prepare_targets.R",
+          "scope": "historical_external_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\methylation_combatmet_project\\data_preprocessing\\02_qc_filter_normalize.R",
+          "scope": "historical_external_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\methylation_combatmet_project\\data_preprocessing\\03_estimate_cell_proportions.R",
+          "scope": "historical_external_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\methylation_combatmet_project\\data_preprocessing\\04_build_harmonized_pheno.R",
+          "scope": "historical_external_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\methylation_combatmet_project\\data_preprocessing\\05_intersect_and_merge_cpgs_loco.R",
+          "scope": "historical_external_project",
+          "exists": true
+        }
+      ],
+      "evidence": "located_historical_logic",
+      "note": "入口存在不证明冻结数值由该版本/配置生成；当前包不执行这些步骤。",
+      "alternative_parents": false
+    },
+    {
+      "id": "corrected_adni",
+      "title": "ADNI修订输入release",
+      "type": "processed_external",
+      "files": [],
+      "parents": [
+        "processed_beta",
+        "diagnosis_rules"
+      ],
+      "processors": [],
+      "evidence": "upstream_sha256_in_manifest",
+      "note": "旧工程的修订表/beta/common_probes；本包继承其经过选择的子集。",
+      "alternative_parents": false
+    },
+    {
+      "id": "diagnosis_rules",
+      "title": "27条样本特异人工修订",
+      "type": "manual_registry",
+      "files": [
+        {
+          "path": "bioco_comparison/vendor/adni_diagnosis_corrections.json",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        }
+      ],
+      "parents": [],
+      "processors": [],
+      "evidence": "current_code",
+      "note": "23条MCI排除；不按RID扩展到所有访视。",
+      "alternative_parents": false
+    },
+    {
+      "id": "region_cache",
+      "title": "原gene_context_features.npz区域缓存",
+      "type": "processed_external",
+      "files": [],
+      "parents": [
+        "processed_beta",
+        "illumina"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\taskfit_research\\regions.py",
+          "scope": "historical_external_project",
+          "exists": true
+        }
+      ],
+      "evidence": "located_historical_logic",
+      "note": "注释均值聚合；当前区域包清单记录缓存SHA，但不证明当前已全量重算。",
+      "alternative_parents": false
+    },
+    {
+      "id": "canonical_regions",
+      "title": "统一799×33502区域和患者输入",
+      "type": "inherited_frozen_input",
+      "files": [
+        {
+          "path": "datasets/adni_labels_20261102/bioco_portable/patients.csv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "datasets/adni_labels_20261102/bioco_portable/regions.npy",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "datasets/adni_labels_20261102/bioco_portable/region_names.npy",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "datasets/adni_labels_20261102/bioco_portable/manifest.json",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "datasets/adni_labels_20261102/bioco_portable/latest_visit_audit.csv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "datasets/adni_labels_20261102/bioco_portable/excluded_latest_MCI.csv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        }
+      ],
+      "parents": [
+        "region_cache",
+        "corrected_adni",
+        "region_map"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\taskfit_research\\build_cag_server.py",
+          "scope": "historical_external_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\server\\prepare_data.py",
+          "scope": "historical_external_project",
+          "exists": true
+        }
+      ],
+      "evidence": "manifest_and_located_historical_logic",
+      "note": "GSE区域继承缓存；ADNI使用实测CpG重新归一化聚合。清单builder_sha256与目前找到的脚本不同。",
+      "alternative_parents": false
+    },
+    {
+      "id": "published_cpg",
+      "title": "两个GSE队列的450131-CpG矩阵与行列轴",
+      "type": "inherited_frozen_input",
+      "files": [
+        {
+          "path": "published_comparison/data/GSE153712.npy",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "published_comparison/data/GSE144858.npy",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "published_comparison/data/cpg_ids.npy",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "published_comparison/data/GSE153712_patients.csv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "published_comparison/data/GSE144858_patients.csv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "published_comparison/data/GSE153712_complete.json",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "published_comparison/data/GSE144858_complete.json",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        }
+      ],
+      "parents": [
+        "processed_beta"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\published_comparison\\prepare_cpg.py",
+          "scope": "historical_external_project",
+          "exists": true
+        }
+      ],
+      "evidence": "complete_json_and_historical_logic",
+      "note": "读取beta_noob_nonmci.csv.gz，不是原始下载矩阵。",
+      "alternative_parents": false
+    },
+    {
+      "id": "adni_measured",
+      "title": "修订ADNI实测CpG包",
+      "type": "inherited_frozen_input",
+      "files": [
+        {
+          "path": "datasets/adni_labels_20261102/published_adni_latest/patients.csv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "datasets/adni_labels_20261102/published_adni_latest/observed_beta.npy",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "datasets/adni_labels_20261102/published_adni_latest/observed_columns.npy",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "datasets/adni_labels_20261102/published_adni_latest/missing_columns.npy",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "datasets/adni_labels_20261102/published_adni_latest/cpg_ids.npy",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "datasets/adni_labels_20261102/published_adni_latest/adni_diagnosis_corrections.json",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "datasets/adni_labels_20261102/published_adni_latest/manifest.json",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        }
+      ],
+      "parents": [
+        "corrected_adni",
+        "published_cpg"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\published_comparison\\adni_external\\prepare.py",
+          "scope": "historical_external_project",
+          "exists": true
+        }
+      ],
+      "evidence": "manifest_and_historical_logic",
+      "note": "当前只用患者、实测值、列映射及规则；旧的插补区域/均值不作新批次结果复用。",
+      "alternative_parents": false
+    },
+    {
+      "id": "public_annotation",
+      "title": "Illumina/Bioconductor外部注释包",
+      "type": "external_resource",
+      "files": [],
+      "parents": [],
+      "processors": [],
+      "evidence": "historical_script_imports",
+      "note": "",
+      "alternative_parents": false
+    },
+    {
+      "id": "fhs_workbook",
+      "title": "FHS eQTM论文补充xlsx",
+      "type": "external_resource",
+      "files": [],
+      "parents": [],
+      "processors": [],
+      "evidence": "source_manifest",
+      "note": "41598_2023_39936_MOESM1_ESM.xlsx；历史目录可见，未核验全部原始下载。",
+      "alternative_parents": false
+    },
+    {
+      "id": "adsp_lists",
+      "title": "ADSP网站四份人工摘录TXT",
+      "type": "manual_extract",
+      "files": [],
+      "parents": [],
+      "processors": [],
+      "evidence": "historical_script_docstring",
+      "note": "不是自动下载的官方标准基因CSV。",
+      "alternative_parents": false
+    },
+    {
+      "id": "reactome_raw",
+      "title": "Reactome映射和通路原始表",
+      "type": "external_resource",
+      "files": [],
+      "parents": [],
+      "processors": [],
+      "evidence": "historical_raw_files_and_script",
+      "note": "Ensembl2Reactome.txt / All_Levels / ReactomePathways.txt。",
+      "alternative_parents": false
+    },
+    {
+      "id": "illumina",
+      "title": "Illumina协调后注释与基因映射",
+      "type": "processed_import",
+      "files": [
+        {
+          "path": "datasets/graph_stage_inputs/illumina_cpg_annotation.tsv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "datasets/graph_stage_inputs/illumina_cpg_gene_edges.tsv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "datasets/graph_stage_inputs/gene_symbol_ensembl.tsv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        }
+      ],
+      "parents": [
+        "public_annotation"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\PriorHG_AD\\scripts\\07_build_illumina_annotation.R",
+          "scope": "historical_external_project",
+          "exists": true
+        }
+      ],
+      "evidence": "input_manifest_and_historical_logic",
+      "note": "",
+      "alternative_parents": false
+    },
+    {
+      "id": "fhs",
+      "title": "FHS协调后功能关系",
+      "type": "processed_import",
+      "files": [
+        {
+          "path": "datasets/graph_stage_inputs/fhs_cis_cpg_gene_edges.tsv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        }
+      ],
+      "parents": [
+        "fhs_workbook"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\PriorHG_AD\\scripts\\06_harmonize_fhs_eqtm.py",
+          "scope": "historical_external_project",
+          "exists": true
+        }
+      ],
+      "evidence": "input_manifest_and_historical_logic",
+      "note": "",
+      "alternative_parents": false
+    },
+    {
+      "id": "adsp",
+      "title": "ADSP整理后支持汇总",
+      "type": "processed_import",
+      "files": [
+        {
+          "path": "datasets/graph_stage_inputs/adsp_gene_support_summary.tsv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        }
+      ],
+      "parents": [
+        "adsp_lists"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\PriorHG_AD\\scripts\\03_harmonize_adsp_topgenes.py",
+          "scope": "historical_external_project",
+          "exists": true
+        }
+      ],
+      "evidence": "input_manifest_and_historical_logic",
+      "note": "",
+      "alternative_parents": false
+    },
+    {
+      "id": "reactome",
+      "title": "Reactome协调后叶通路关系",
+      "type": "processed_import",
+      "files": [
+        {
+          "path": "datasets/graph_stage_inputs/reactome_gene_pathway_edges_leaf.tsv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        }
+      ],
+      "parents": [
+        "reactome_raw"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\PriorHG_AD\\scripts\\05_harmonize_reactome.py",
+          "scope": "historical_external_project",
+          "exists": true
+        }
+      ],
+      "evidence": "input_manifest_and_historical_logic",
+      "note": "",
+      "alternative_parents": false
+    },
+    {
+      "id": "annotation",
+      "title": "当前CpG注释冻结副本",
+      "type": "inherited_annotation",
+      "files": [
+        {
+          "path": "server/resources/nodes_cpg.tsv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        }
+      ],
+      "parents": [
+        "illumina"
+      ],
+      "processors": [],
+      "evidence": "frozen_input_and_historical_origin",
+      "note": "372594行；包含gene_symbols_raw/gene_groups_raw。",
+      "alternative_parents": false
+    },
+    {
+      "id": "cpg_universe",
+      "title": "图节点全集",
+      "type": "integration_generated",
+      "files": [
+        {
+          "path": "datasets/graph_stage_inputs/cpg_universe.tsv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        }
+      ],
+      "parents": [
+        "annotation"
+      ],
+      "processors": [],
+      "evidence": "integration_manifest",
+      "note": "整合时提取cpg_id、去重排序；无独立正式重建入口。",
+      "alternative_parents": false
+    },
+    {
+      "id": "region_map",
+      "title": "稀疏CpG到区域均值映射",
+      "type": "inherited_mapping",
+      "files": [
+        {
+          "path": "server/resources/region_cpg_mean_map.npz",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        }
+      ],
+      "parents": [
+        "annotation",
+        "published_cpg"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\published_comparison\\extension\\build_server_bundle.py",
+          "scope": "historical_external_project",
+          "exists": true
+        }
+      ],
+      "evidence": "located_historical_logic",
+      "note": "与区域名称轴一起构建；当前主要作为历史生成谱系和预检指纹，不再用于第5步重算ADNI区域。",
+      "alternative_parents": false
+    },
+    {
+      "id": "kg",
+      "title": "第0步知识库整合",
+      "type": "current_generated",
+      "files": [
+        {
+          "path": "results/<GRAPH>/00_graph/knowledgebase/*",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        }
+      ],
+      "parents": [
+        "illumina",
+        "fhs",
+        "adsp",
+        "reactome",
+        "cpg_universe"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\graph_stage\\knowledge.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\graph_stage\\vendor\\knowledgebase.py",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "",
+      "alternative_parents": false
+    },
+    {
+      "id": "hypergraph",
+      "title": "四关系超图及成员矩阵",
+      "type": "current_generated",
+      "files": [
+        {
+          "path": "results/<GRAPH>/00_graph/hypergraph/*",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        }
+      ],
+      "parents": [
+        "kg"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\graph_stage\\knowledge.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\graph_stage\\vendor\\hypergraph.py",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "",
+      "alternative_parents": false
+    },
+    {
+      "id": "graph_adapter",
+      "title": "图输入适配",
+      "type": "current_generated",
+      "files": [
+        {
+          "path": "results/<GRAPH>/00_graph/data/*",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        }
+      ],
+      "parents": [
+        "hypergraph",
+        "kg"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\graph_stage\\src\\rhbio\\adapt.py",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "",
+      "alternative_parents": false
+    },
+    {
+      "id": "graph_split",
+      "title": "图消息/监督拆分",
+      "type": "current_generated",
+      "files": [
+        {
+          "path": "results/<GRAPH>/00_graph/artifacts/graph_bundle.pt",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        },
+        {
+          "path": "results/<GRAPH>/00_graph/artifacts/split_audit.json",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        }
+      ],
+      "parents": [
+        "graph_adapter"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\graph_stage\\src\\rhbio\\graph.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\graph_stage\\src\\rhbio\\split.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\graph_stage\\verify.py",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "",
+      "alternative_parents": false
+    },
+    {
+      "id": "graph_checkpoint",
+      "title": "自监督检查点",
+      "type": "current_generated",
+      "files": [
+        {
+          "path": "results/<GRAPH>/00_graph/artifacts/best_checkpoint.pt",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        }
+      ],
+      "parents": [
+        "graph_split"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\graph_stage\\src\\rhbio\\trainer.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\graph_stage\\src\\rhbio\\model.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\graph_stage\\src\\rhbio\\objectives.py",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "",
+      "alternative_parents": false
+    },
+    {
+      "id": "graph_gate",
+      "title": "图指标及科学门",
+      "type": "current_generated",
+      "files": [
+        {
+          "path": "results/<GRAPH>/00_graph/evaluation/*",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        }
+      ],
+      "parents": [
+        "graph_checkpoint",
+        "graph_split"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\graph_stage\\src\\rhbio\\evaluation.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\graph_stage\\src\\rhbio\\diagnostics.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\graph_stage\\src\\rhbio\\biology.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\graph_stage\\src\\rhbio\\gate.py",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "",
+      "alternative_parents": false
+    },
+    {
+      "id": "new_embedding",
+      "title": "通过正式科学门的新图嵌入",
+      "type": "conditional_generated",
+      "files": [
+        {
+          "path": "results/<GRAPH>/00_graph/export/hyperedge_embeddings.npz",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        }
+      ],
+      "parents": [
+        "graph_gate",
+        "graph_checkpoint"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\graph_stage\\src\\rhbio\\export.py",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "当前没有正式发布包；不得把smoke导出作为正式新图。",
+      "alternative_parents": false
+    },
+    {
+      "id": "legacy_graph",
+      "title": "默认冻结的历史图嵌入和知识注释",
+      "type": "inherited_frozen_input",
+      "files": [
+        {
+          "path": "datasets/adni_labels_20261102/bioco_portable/results/relational_multiscale_complete/graph/hyperedge_embeddings.npz",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "datasets/adni_labels_20261102/bioco_portable/work/relational_multiscale_complete/knowledge_base/integrated_v1/gene_xref.tsv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "datasets/adni_labels_20261102/bioco_portable/work/relational_multiscale_complete/knowledge_base/integrated_v1/edges_gene_pathway_leaf.tsv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        }
+      ],
+      "parents": [],
+      "processors": [],
+      "evidence": "input_manifest",
+      "note": "默认嵌入SHA256=48664c66...；当前整合代码不等于已经替换该文件。",
+      "alternative_parents": false
+    },
+    {
+      "id": "graph_release",
+      "title": "正式图发布包",
+      "type": "conditional_generated",
+      "files": [
+        {
+          "path": "datasets/graph_releases/<name>/*",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        }
+      ],
+      "parents": [
+        "new_embedding",
+        "canonical_regions",
+        "kg"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\graph_stage\\release.py",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "患者和区域仍从统一包复制，仅换新发布包中的图/知识文件。",
+      "alternative_parents": false
+    },
+    {
+      "id": "selected_graph",
+      "title": "本批次所选图先验",
+      "type": "runtime_selection",
+      "files": [],
+      "parents": [
+        "legacy_graph",
+        "graph_release"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\server\\workflow.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\bioco_comparison\\vendor\\topology.py",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "默认历史冻结图，或显式--graph-release选择的正式新图；不是二者叠加。",
+      "alternative_parents": true
+    },
+    {
+      "id": "foundation",
+      "title": "TabPFN外部预训练权重",
+      "type": "downloaded_pretrained",
+      "files": [
+        {
+          "path": "bioco_comparison/weights/tabpfn-v2-classifier-finetuned-zk73skhh.ckpt",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "bioco_comparison/weights/tabpfn-v3-classifier-v3_default.ckpt",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "bioco_comparison/weights/tabpfn-v3-classifier-v3_default.source.json",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        }
+      ],
+      "parents": [],
+      "processors": [],
+      "evidence": "restored_assets_and_v3_source_json",
+      "note": "只用于选择的TabPFN通用对照，与图自监督检查点无关。",
+      "alternative_parents": false
+    },
+    {
+      "id": "authors",
+      "title": "文献补充表/作者函数/评分权重",
+      "type": "external_resource",
+      "files": [
+        {
+          "path": "published_comparison/extension/PMC9388493/41467_2022_32475_MOESM4_ESM.xlsx",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "published_comparison/extension/13195_2025_1733_MOESM2_ESM.xlsx",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "published_comparison/extension/upstream/methylcog/R/score_methylcog.R",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "published_comparison/extension/upstream/methylcog/inst/extdata/methylcog_29cpg_weights.csv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "published_comparison/extension/upstream/methylcog/inst/extdata/methylcog_scaling_parameters.csv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "published_comparison/extension/upstream/methylcog/inst/extdata/methylcog_score_scalers.csv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "published_comparison/extension/upstream/AD-meta-analysis-blood/code/validation/out_of_sample_validation.Rmd",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "published_comparison/extension/upstream/DNAm-and-RI/code/00_utility/mrs.R",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        }
+      ],
+      "parents": [],
+      "processors": [],
+      "evidence": "tree_and_supplement_records",
+      "note": "",
+      "alternative_parents": false
+    },
+    {
+      "id": "published_weights",
+      "title": "公开元分析的冻结97-CpG权重",
+      "type": "processed_public_resource",
+      "files": [
+        {
+          "path": "server/resources/published_meta_weights.csv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        }
+      ],
+      "parents": [
+        "authors"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\PriorHG_AD_RelationalMultiscale_Complete\\published_comparison\\extension\\build_server_bundle.py",
+          "scope": "historical_external_project",
+          "exists": true
+        }
+      ],
+      "evidence": "located_historical_packing_logic",
+      "note": "区别于当前每种子源域重拟合的source_weights.csv。",
+      "alternative_parents": false
+    },
+    {
+      "id": "kegg",
+      "title": "KEGG冻结API缓存",
+      "type": "downloaded_api_cache",
+      "files": [
+        {
+          "path": "bioco_interpretation/kegg_analysis/cache/pathways.tsv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "bioco_interpretation/kegg_analysis/cache/gene_pathway.tsv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "bioco_interpretation/kegg_analysis/cache/genes.tsv",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "bioco_interpretation/kegg_analysis/cache/release.txt",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        },
+        {
+          "path": "bioco_interpretation/kegg_analysis/cache/sources.json",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        }
+      ],
+      "parents": [],
+      "processors": [],
+      "evidence": "sources_json_with_urls_time_hashes",
+      "note": "当前富集入口本地解析；没有随包正式下载入口。",
+      "alternative_parents": false
+    },
+    {
+      "id": "run_config",
+      "title": "批次配置/源码和输入谱系",
+      "type": "current_generated",
+      "files": [
+        {
+          "path": "results/<RUN>/run.json",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        },
+        {
+          "path": "results/<RUN>/source_snapshot/*",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        }
+      ],
+      "parents": [
+        "canonical_regions",
+        "selected_graph",
+        "foundation",
+        "authors",
+        "kegg"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\server\\pipeline.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\server\\workflow.py",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "",
+      "alternative_parents": false
+    },
+    {
+      "id": "main",
+      "title": "第1步BioCo-GAT冻结基线",
+      "type": "current_generated",
+      "files": [
+        {
+          "path": "results/<RUN>/01_benchmark/bioco_gat/seed_*/model.joblib",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        },
+        {
+          "path": "results/<RUN>/01_benchmark/bioco_gat/seed_*/selection_lock.json",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        },
+        {
+          "path": "results/<RUN>/01_benchmark/bioco_gat/seed_*/predictions.csv",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        },
+        {
+          "path": "results/<RUN>/01_benchmark/bioco_gat/seed_*/metrics.csv",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        }
+      ],
+      "parents": [
+        "canonical_regions",
+        "selected_graph",
+        "run_config"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\bioco_comparison\\benchmark.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\bioco_comparison\\vendor\\run.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\bioco_comparison\\vendor\\clinical_gat_data.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\bioco_comparison\\vendor\\calibration.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\bioco_comparison\\vendor\\topology.py",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "",
+      "alternative_parents": false
+    },
+    {
+      "id": "generic",
+      "title": "第2步通用模型输出",
+      "type": "current_generated",
+      "files": [
+        {
+          "path": "results/<RUN>/01_benchmark/<METHOD>/seed_*/*",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        }
+      ],
+      "parents": [
+        "canonical_regions",
+        "selected_graph",
+        "foundation",
+        "run_config"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\bioco_comparison\\benchmark.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\bioco_comparison\\estimators.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\bioco_comparison\\neural.py",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "图先验和TabPFN权重仅按所选方法使用。",
+      "alternative_parents": false
+    },
+    {
+      "id": "summary",
+      "title": "第3步比较汇总",
+      "type": "current_generated",
+      "files": [
+        {
+          "path": "results/<RUN>/01_benchmark/report/*",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        }
+      ],
+      "parents": [
+        "main",
+        "generic"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\bioco_comparison\\benchmark.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\bioco_comparison\\reporting\\build_report.py",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "",
+      "alternative_parents": false
+    },
+    {
+      "id": "ablation",
+      "title": "第4步独立重复五折",
+      "type": "current_generated",
+      "files": [
+        {
+          "path": "results/<RUN>/04_ablation_cv/seed_*/fold_*/split.json",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        },
+        {
+          "path": "results/<RUN>/04_ablation_cv/seed_*/fold_*/*/predictions.csv",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        },
+        {
+          "path": "results/<RUN>/04_ablation_cv/report/*",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        }
+      ],
+      "parents": [
+        "canonical_regions",
+        "selected_graph",
+        "run_config"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\bioco_ablation\\run.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\bioco_ablation\\models.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\bioco_ablation\\report.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\bioco_ablation\\publication.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\bioco_ablation\\figures.py",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "不读取第1步模型；每折独立拟合/选择预处理和模型。",
+      "alternative_parents": false
+    },
+    {
+      "id": "shared_reference",
+      "title": "第5步同批次共享BioCo基线",
+      "type": "current_generated",
+      "files": [
+        {
+          "path": "results/<RUN>/05_published/reference/shared_baseline.json",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        },
+        {
+          "path": "results/<RUN>/05_published/reference/bioco_gat/seed_*/*",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        }
+      ],
+      "parents": [
+        "main"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\published_comparison\\run_benchmark.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\server\\pipeline.py",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "模型、预处理、阈值、预测精确副本；不独立训练。",
+      "alternative_parents": false
+    },
+    {
+      "id": "python_pub",
+      "title": "文献Python源模型及GSE外测",
+      "type": "current_generated",
+      "files": [
+        {
+          "path": "results/<RUN>/05_published/python/<TRACK>/*",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        }
+      ],
+      "parents": [
+        "canonical_regions",
+        "published_cpg",
+        "shared_reference",
+        "run_config"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\published_comparison\\run_benchmark.py",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "共享BioCo父依赖仅在所选方法含BioCo时需要。",
+      "alternative_parents": false
+    },
+    {
+      "id": "r_inputs",
+      "title": "文献R面板与划分",
+      "type": "current_generated",
+      "files": [
+        {
+          "path": "results/<RUN>/05_published/inputs/r/*",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        }
+      ],
+      "parents": [
+        "published_cpg",
+        "canonical_regions",
+        "authors",
+        "published_weights"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\published_comparison\\extension\\prepare_inputs.py",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "",
+      "alternative_parents": false
+    },
+    {
+      "id": "r_models",
+      "title": "文献R模型和原始预测",
+      "type": "current_generated",
+      "files": [
+        {
+          "path": "results/<RUN>/05_published/r/<TRACK>/*",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        }
+      ],
+      "parents": [
+        "r_inputs",
+        "authors"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\published_comparison\\extension\\run_author_models.R",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "",
+      "alternative_parents": false
+    },
+    {
+      "id": "adni_inputs",
+      "title": "新批次ADNI区域及CpG面板",
+      "type": "current_generated",
+      "files": [
+        {
+          "path": "results/<RUN>/05_published/adni/inputs/*",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        }
+      ],
+      "parents": [
+        "adni_measured",
+        "canonical_regions",
+        "published_cpg",
+        "r_inputs"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\published_comparison\\extension\\adni_external.py",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "区域沿用通用输入；缺失CpG只用源训练均值；不是复用准备包中的旧插补结果。",
+      "alternative_parents": false
+    },
+    {
+      "id": "adni_predictions",
+      "title": "文献ADNI冻结推断",
+      "type": "current_generated",
+      "files": [
+        {
+          "path": "results/<RUN>/05_published/adni/results/<TRACK>/*",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        }
+      ],
+      "parents": [
+        "adni_inputs",
+        "python_pub",
+        "r_models",
+        "shared_reference"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\published_comparison\\extension\\adni_external.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\published_comparison\\extension\\predict_adni.R",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "",
+      "alternative_parents": false
+    },
+    {
+      "id": "pub_report",
+      "title": "第5步汇总与图表",
+      "type": "current_generated",
+      "files": [
+        {
+          "path": "results/<RUN>/05_published/report/*",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        }
+      ],
+      "parents": [
+        "shared_reference",
+        "python_pub",
+        "r_models",
+        "adni_predictions"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\published_comparison\\extension\\finalize.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\published_comparison\\extension\\result_scope.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\published_comparison\\extension\\build_report.py",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "",
+      "alternative_parents": false
+    },
+    {
+      "id": "interpretation",
+      "title": "第6步冻结模型解释",
+      "type": "current_generated",
+      "files": [
+        {
+          "path": "results/<RUN>/06_interpretation/tables/node_rankings_by_cohort.csv",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        },
+        {
+          "path": "results/<RUN>/06_interpretation/*",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        }
+      ],
+      "parents": [
+        "main",
+        "canonical_regions"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\bioco_interpretation\\run.py",
+          "scope": "current_project",
+          "exists": true
+        },
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\bioco_interpretation\\figures.py",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "重放模型，不重新训练；不依赖文献比较结果。",
+      "alternative_parents": false
+    },
+    {
+      "id": "enrichment",
+      "title": "第7步回溯与通路分析",
+      "type": "current_generated",
+      "files": [
+        {
+          "path": "results/<RUN>/07_enrichment/*",
+          "scope": "current_project",
+          "exists": null,
+          "expected_pattern": true
+        }
+      ],
+      "parents": [
+        "interpretation",
+        "main",
+        "canonical_regions",
+        "annotation",
+        "kegg"
+      ],
+      "processors": [
+        {
+          "path": "D:\\Python Projects\\code\\PriorHG_AD\\Bioco-GAT\\bioco_interpretation\\kegg_analysis.py",
+          "scope": "current_project",
+          "exists": true
+        }
+      ],
+      "evidence": "current_code",
+      "note": "从注释重建区域–CpG成员，不把成员映射等同于CpG因果归因。",
+      "alternative_parents": false
+    },
+    {
+      "id": "legacy_matched",
+      "title": "旧区域版本",
+      "type": "historical_inactive",
+      "files": [
+        {
+          "path": "datasets/adni_labels_20261102/bioco_matched/manifest.json",
+          "scope": "current_project",
+          "exists": true,
+          "expected_pattern": false
+        }
+      ],
+      "parents": [],
+      "processors": [],
+      "evidence": "historical_manifest_and_current_rejection",
+      "note": "新统一入口不用；保留为旧结果来源。",
+      "alternative_parents": false
+    }
+  ],
+  "observed": {
+    "n_patients": 799,
+    "region_shape": [
+      799,
+      33502
+    ],
+    "patients_per_cohort": {
+      "ADNI": 256,
+      "GSE144858": 172,
+      "GSE153712": 371
+    },
+    "declared_manifest_patients": 810,
+    "recorded_builder_sha256": "a6c2c5d140e9b177b313bcc1cddbca5e9fadf1406012b63c0b221ab84d6fe412",
+    "located_historical_builder_sha256": "6128d6518f9787ff52a75ef47354ff507131dc288c2cd0b6c780d380418aa172",
+    "formal_graph_release_present": false
+  },
+  "validation": {
+    "dependency_nodes": 48,
+    "acyclic": true,
+    "all_listed_processor_files_exist": true
+  },
+  "limitations": [
+    "Historical scripts are located implementations, not certified exact producer versions.",
+    "Downloaded raw data and all original download events are not completely bundled/verified.",
+    "Existing matrix checks do not certify unverified diagnoses, cell estimates, or all upstream processing."
+  ],
+  "dependency_semantics": "Union of dependency edges for the default workflow; method-specific/alternative dependencies are noted, not all resources are consumed by every model."
+}

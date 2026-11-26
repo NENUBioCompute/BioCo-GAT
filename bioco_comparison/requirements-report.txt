@@ -1,0 +1,4 @@
+matplotlib>=3.8,<4
+plotly>=6.1.1,<7
+kaleido>=1,<2
+# Kaleido PDF export needs a local Chrome/Chromium browser and CJK fonts.

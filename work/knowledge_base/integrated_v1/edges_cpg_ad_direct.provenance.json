@@ -1,0 +1,9 @@
+{
+  "materialized": false,
+  "reason": "large optional evidence table",
+  "source": {
+    "path": "/home/sdb1/qujing/PriorHG_AD/knowledge_base/integrated_v1/edges_cpg_ad_direct.tsv",
+    "size": 2957566988,
+    "mtime_ns": 1792856300050000916
+  }
+}

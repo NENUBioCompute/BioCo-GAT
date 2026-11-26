@@ -1,0 +1,20 @@
+Software environment
+
+The MethylCog analyses and scoring function were developed in R.
+
+Recommended software:
+- R version 4.3.0 or later
+- RStudio recommended but not required
+
+Core R packages used in the manuscript workflow included:
+- glmnet
+- dplyr
+- data.table
+- pROC
+- ggplot2
+- psych
+- stats
+
+Additional packages may be required for full DNAm preprocessing and manuscript analyses, including methylation-array preprocessing, cell-type estimation, batch correction, and epigenetic clock calculation. Those full preprocessing steps require access to restricted individual-level DNAm data and are not directly reproducible from this repository alone.
+
+The public scoring function in `R/score_methylcog.R` uses base R only.

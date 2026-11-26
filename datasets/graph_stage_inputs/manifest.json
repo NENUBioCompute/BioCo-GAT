@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "feature_policy": "external_only",
+  "patient_labels_included": false,
+  "n_cpg_universe": 372594,
+  "files": {
+    "illumina_cpg_annotation.tsv": "159262ea79134fb9a5577b0c986cc24f327c486b0a7aa584645f6429f1059a64",
+    "illumina_cpg_gene_edges.tsv": "e7442b291dcbc50980e6372c0c4cea5b806d9b32cddf3b0d007114b6f6385f53",
+    "gene_symbol_ensembl.tsv": "7a0d90c4fb75d628d0e8ffaadbb6245ae7695f2a61fe3d2da4bb77b07fe02e51",
+    "fhs_cis_cpg_gene_edges.tsv": "ce6be3021977834f96291ee22d054b9951df2ad73143bdec643bed47fd1e8d66",
+    "adsp_gene_support_summary.tsv": "4457d61e94a86e0cdfec3e343c6e2c904050438e68c3b2746c51848dec5919c7",
+    "reactome_gene_pathway_edges_leaf.tsv": "eb15ec365c5bdc7f80dee30e451f54a7f9cdfab1e7f54d1ddbcdf7aa9be96617",
+    "cpg_universe.tsv": "3a994150ead063f59b0d93fc7a4d6a47a9b001628f73ed7845dab9f94c5f4533"
+  },
+  "sources": {
+    "illumina_cpg_annotation.tsv": {
+      "path": "D:\\Python Projects\\code\\PriorHG_AD\\knowledge_base\\harmonized\\illumina\\illumina_cpg_annotation.tsv",
+      "bytes": 35498388
+    },
+    "illumina_cpg_gene_edges.tsv": {
+      "path": "D:\\Python Projects\\code\\PriorHG_AD\\knowledge_base\\harmonized\\illumina\\illumina_cpg_gene_edges.tsv",
+      "bytes": 45947100
+    },
+    "gene_symbol_ensembl.tsv": {
+      "path": "D:\\Python Projects\\code\\PriorHG_AD\\knowledge_base\\harmonized\\illumina\\gene_symbol_ensembl.tsv",
+      "bytes": 453163
+    },
+    "fhs_cis_cpg_gene_edges.tsv": {
+      "path": "D:\\Python Projects\\code\\PriorHG_AD\\knowledge_base\\harmonized\\fhs_eqtm\\fhs_cis_cpg_gene_edges.tsv",
+      "bytes": 4738188
+    },
+    "adsp_gene_support_summary.tsv": {
+      "path": "D:\\Python Projects\\code\\PriorHG_AD\\knowledge_base\\harmonized\\adsp\\adsp_gene_support_summary.tsv",
+      "bytes": 18034
+    },
+    "reactome_gene_pathway_edges_leaf.tsv": {
+      "path": "D:\\Python Projects\\code\\PriorHG_AD\\knowledge_base\\harmonized\\reactome\\reactome_gene_pathway_edges_leaf.tsv",
+      "bytes": 14280824
+    },
+    "cpg_universe.tsv": {
+      "path": "C:\\Users\\12195\\.codex\\visualizations\\2026\\11\\02\\01a19a06-3693-7b92-b4a6-7dc2287e2c41\\bioco_graph_inputs\\cpg_universe.tsv",
+      "bytes": 4471136
+    }
+  },
+  "note": "Raw external-prior harmonized tables. Truncated inputs beside the requested code checkout are excluded. The node universe matches the current BioCo-GAT annotation; historical embeddings are not claimed to be reproduced byte-for-byte."
+}

@@ -1,0 +1,21 @@
+[
+  "miami_blood_clinical_n_sources",
+  "miami_blood_clinical_max_neglog10p",
+  "miami_blood_clinical_mean_top3_neglog10p",
+  "miami_blood_biomarker_n_sources",
+  "miami_blood_biomarker_max_neglog10p",
+  "miami_blood_biomarker_mean_top3_neglog10p",
+  "miami_brain_neuropathology_n_sources",
+  "miami_brain_neuropathology_max_neglog10p",
+  "miami_brain_neuropathology_mean_top3_neglog10p",
+  "n_eqtm_genes",
+  "n_positional_genes",
+  "adsp_eqtm_n_genes",
+  "adsp_positional_n_genes",
+  "adsp_eqtm_cross_analysis_n_genes",
+  "adsp_eqtm_cross_ancestry_n_genes",
+  "adsp_positional_cross_analysis_n_genes",
+  "adsp_positional_cross_ancestry_n_genes",
+  "fhs_cis_n_edges",
+  "fhs_cis_max_r2"
+]

@@ -1,0 +1,36 @@
+{
+  "schema_version": "PriorHG-AD-aligned-KB-v1",
+  "alignment_method": "filter integrated external knowledge to fixed common probe universe",
+  "source_knowledgebase": "/home/sdb1/qujing/PriorHG_AD/knowledge_base/integrated_v1",
+  "source_manifest": {
+    "path": "/home/sdb1/qujing/PriorHG_AD/knowledge_base/integrated_v1/knowledgebase_manifest.json",
+    "size": 489,
+    "mtime_ns": 1792856341996908480,
+    "sha256": "632612855d95d974e5abdea1d34eee7e0134e45b89764cc000fbd10116b76447"
+  },
+  "cpg_universe_size": 372594,
+  "common_probe_order_sha256": "3a3f9217dbb9a5462cb65878fde401910047bb7b372ff85898fb16afa8727726",
+  "direct_evidence_materialized": false,
+  "row_counts": {
+    "nodes_cpg.tsv": 372594,
+    "edges_cpg_gene.tsv": 390508,
+    "cpg_prior_features_global.tsv": 372594,
+    "cpg_prior_features_outer_ADNI.tsv": 372594,
+    "cpg_prior_features_outer_GSE144858.tsv": 372594,
+    "cpg_prior_features_outer_GSE153712.tsv": 372594,
+    "nodes_gene.tsv": 21128,
+    "nodes_pathway.tsv": 2883,
+    "nodes_disease.tsv": 1,
+    "gene_xref.tsv": 21026,
+    "edges_gene_ad.tsv": 65,
+    "edges_gene_pathway_leaf.tsv": 56031,
+    "edges_gene_pathway_all_levels.tsv": 158206,
+    "adsp_unmapped_genes.tsv": 9
+  },
+  "folds": [
+    "ADNI",
+    "GSE144858",
+    "GSE153712"
+  ],
+  "no_single_prior_scalar": true
+}

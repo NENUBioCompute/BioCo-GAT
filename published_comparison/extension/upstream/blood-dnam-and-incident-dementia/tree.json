@@ -1,0 +1,391 @@
+{
+  "sha": "8fd15d50cfe9c061e15452b25114fc8f021fda7c",
+  "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/trees/8fd15d50cfe9c061e15452b25114fc8f021fda7c",
+  "tree": [
+    {
+      "path": ".gitattributes",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "dfe0770424b2a19faf507a501ebfc23be8f54e7b",
+      "size": 66,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/dfe0770424b2a19faf507a501ebfc23be8f54e7b"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2954cd5e299f5f49f0ece94311dec296cc359b5c",
+      "size": 11112,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/2954cd5e299f5f49f0ece94311dec296cc359b5c"
+    },
+    {
+      "path": "code",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "df6d8ea782e71ba7292808f470a3eff206d94724",
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/trees/df6d8ea782e71ba7292808f470a3eff206d94724"
+    },
+    {
+      "path": "code/ADNI",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6f1d45d825307444a7992b33fd4c080ff0ee53b0",
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/trees/6f1d45d825307444a7992b33fd4c080ff0ee53b0"
+    },
+    {
+      "path": "code/ADNI/.Rhistory",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5b9a963bbae9d41eea07775ffd37104799ff8e2b",
+      "size": 594,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/5b9a963bbae9d41eea07775ffd37104799ff8e2b"
+    },
+    {
+      "path": "code/ADNI/cpg_test",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8acf08453891179afe6df2085db7f684b4c865f4",
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/trees/8acf08453891179afe6df2085db7f684b4c865f4"
+    },
+    {
+      "path": "code/ADNI/cpg_test/cox_cpg_test_ADNI.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "626cdecd33efb88a578a03f4b7e40f704dcb39c8",
+      "size": 13397,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/626cdecd33efb88a578a03f4b7e40f704dcb39c8"
+    },
+    {
+      "path": "code/ADNI/preprocessing",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e5e8830ead60b1080e2bb5ce5803b12da2109adf",
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/trees/e5e8830ead60b1080e2bb5ce5803b12da2109adf"
+    },
+    {
+      "path": "code/ADNI/preprocessing/.DS_Store",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5008ddfcf53c02e82d7eee2e57c38e5672ef89f6",
+      "size": 6148,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/5008ddfcf53c02e82d7eee2e57c38e5672ef89f6"
+    },
+    {
+      "path": "code/ADNI/preprocessing/.Rhistory",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "size": 0,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+    },
+    {
+      "path": "code/ADNI/preprocessing/cn_mci_processing.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6eae9b92c553022ea1d2a2ed1097b8befbf6ee55",
+      "size": 2820,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/6eae9b92c553022ea1d2a2ed1097b8befbf6ee55"
+    },
+    {
+      "path": "code/ADNI/preprocessing/preprocessing_ADNI.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30281a79b8fb126063027cb9b8668f1ea524bbb2",
+      "size": 15930,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/30281a79b8fb126063027cb9b8668f1ea524bbb2"
+    },
+    {
+      "path": "code/DMR",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "0cbee4842e8746adc7eaa098b936ac7af0ac1c40",
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/trees/0cbee4842e8746adc7eaa098b936ac7af0ac1c40"
+    },
+    {
+      "path": "code/DMR/coMethDMR.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "75b66771d6f9650d26637203a95ad2cb5756b357",
+      "size": 7926,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/75b66771d6f9650d26637203a95ad2cb5756b357"
+    },
+    {
+      "path": "code/DMR/combp_annotation.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6ba9bc31f322b7d6c0e48ab743a88cf7f0f8228e",
+      "size": 2768,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/6ba9bc31f322b7d6c0e48ab743a88cf7f0f8228e"
+    },
+    {
+      "path": "code/Framingham",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e46b388fe415a644623ea5afd6dcbc6b2c49940d",
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/trees/e46b388fe415a644623ea5afd6dcbc6b2c49940d"
+    },
+    {
+      "path": "code/Framingham/.Rhistory",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3979b37f9e73d64ea124a393bd055b85da58ec8f",
+      "size": 8012,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/3979b37f9e73d64ea124a393bd055b85da58ec8f"
+    },
+    {
+      "path": "code/Framingham/cpg_test",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1ea52fd067c85a7b67e135908a4bd966d908cbf3",
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/trees/1ea52fd067c85a7b67e135908a4bd966d908cbf3"
+    },
+    {
+      "path": "code/Framingham/cpg_test/.Rhistory",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6a478f0a6f0ff9a1ecca9878f04a5021d9452f4a",
+      "size": 363,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/6a478f0a6f0ff9a1ecca9878f04a5021d9452f4a"
+    },
+    {
+      "path": "code/Framingham/cpg_test/cox_cpg_test_FHS9.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ea7e434c6102e6786032490284f1e26dd05511c7",
+      "size": 12707,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/ea7e434c6102e6786032490284f1e26dd05511c7"
+    },
+    {
+      "path": "code/Framingham/cpg_test/kinship.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4803c81e8c7ec2df3f379d00cee41de396155f9f",
+      "size": 3717,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/4803c81e8c7ec2df3f379d00cee41de396155f9f"
+    },
+    {
+      "path": "code/Framingham/preprocessing",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "36f53b71a04fa3c0671ecf6d3cc5a5fbf6419403",
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/trees/36f53b71a04fa3c0671ecf6d3cc5a5fbf6419403"
+    },
+    {
+      "path": "code/Framingham/preprocessing/preprocessing_EPIC_Offspring.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ba778d99b01f82a9574941f73f097054edcf739",
+      "size": 21066,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/8ba778d99b01f82a9574941f73f097054edcf739"
+    },
+    {
+      "path": "code/MRS_analysis",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5d5c151ed662fb7914753b8c2dcac3f28726731d",
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/trees/5d5c151ed662fb7914753b8c2dcac3f28726731d"
+    },
+    {
+      "path": "code/MRS_analysis/MRS_model.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "925a9ed930a0cbf86b7d84a75d5dfb445eea58d9",
+      "size": 11750,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/925a9ed930a0cbf86b7d84a75d5dfb445eea58d9"
+    },
+    {
+      "path": "code/brain_blood_corr",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c9b7a454fe895be0212428c1595817d6753256ac",
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/trees/c9b7a454fe895be0212428c1595817d6753256ac"
+    },
+    {
+      "path": "code/brain_blood_corr/brain_blood_corr.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d9d97121e2c04997b24259a71bf6f84b18a6e104",
+      "size": 10913,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/d9d97121e2c04997b24259a71bf6f84b18a6e104"
+    },
+    {
+      "path": "code/check_overlap",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a7c0ae7304e72ac5a5a44b3e1bdcdf103b3d2507",
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/trees/a7c0ae7304e72ac5a5a44b3e1bdcdf103b3d2507"
+    },
+    {
+      "path": "code/check_overlap/check_overlap.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "980096b327768ad921560e8eb37ac74ff40dde76",
+      "size": 7679,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/980096b327768ad921560e8eb37ac74ff40dde76"
+    },
+    {
+      "path": "code/covariates_analysis",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "3a1e2738a0ec9c6f2c171c6db86e39f0dc3220ec",
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/trees/3a1e2738a0ec9c6f2c171c6db86e39f0dc3220ec"
+    },
+    {
+      "path": "code/covariates_analysis/covariates_analysis_FHS9_ADNI_sig_cpgs.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "964805736a0efb3bb0848a46cde4d672d0dc89a2",
+      "size": 9298,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/964805736a0efb3bb0848a46cde4d672d0dc89a2"
+    },
+    {
+      "path": "code/meta_analysis",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5c24aca143cc5b8c93f0065640adc2c8edb08871",
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/trees/5c24aca143cc5b8c93f0065640adc2c8edb08871"
+    },
+    {
+      "path": "code/meta_analysis/forest_plot.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "af94ee9a757d9bc90b3ad4b8c6b34b3aba71c2a6",
+      "size": 1732,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/af94ee9a757d9bc90b3ad4b8c6b34b3aba71c2a6"
+    },
+    {
+      "path": "code/meta_analysis/manhattan_plot.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "320ff42a2487d46c9f90b8b350f3c6212964a872",
+      "size": 2283,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/320ff42a2487d46c9f90b8b350f3c6212964a872"
+    },
+    {
+      "path": "code/meta_analysis/meta_analysis.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "810286d53546c5f90c7b5282b7de18c9e1cbaa8a",
+      "size": 17592,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/810286d53546c5f90c7b5282b7de18c9e1cbaa8a"
+    },
+    {
+      "path": "code/pathway_analysis",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a618d525114575956449a561de62f6314e640790",
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/trees/a618d525114575956449a561de62f6314e640790"
+    },
+    {
+      "path": "code/pathway_analysis/methylGSA.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad308b3875ffcab892977c28913ecea923f0ebba",
+      "size": 3134,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/ad308b3875ffcab892977c28913ecea923f0ebba"
+    },
+    {
+      "path": "code/session_info.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "812f2ffde41fc4f704f44b2ca567b3ab1cc5339f",
+      "size": 1969,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/812f2ffde41fc4f704f44b2ca567b3ab1cc5339f"
+    },
+    {
+      "path": "code/utility",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7ecf4e4aff35e07fcfc8ebda7ee3190c1a71f246",
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/trees/7ecf4e4aff35e07fcfc8ebda7ee3190c1a71f246"
+    },
+    {
+      "path": "code/utility/.Rhistory",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5fd7be23ee3a3c364bdc279f1cd69493b8f1b96a",
+      "size": 3907,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/5fd7be23ee3a3c364bdc279f1cd69493b8f1b96a"
+    },
+    {
+      "path": "code/utility/BE.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "be5b60184b506435a297bee83e1ec84e75bb563d",
+      "size": 1768,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/be5b60184b506435a297bee83e1ec84e75bb563d"
+    },
+    {
+      "path": "code/utility/MRS_aux_fn.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6fdf5cdad2641a592c8b714d581060cb28dfc19",
+      "size": 4153,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/a6fdf5cdad2641a592c8b714d581060cb28dfc19"
+    },
+    {
+      "path": "code/utility/annotation_and_bacon.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d780dcbf0238da4b45e8fe3530368223b83429bd",
+      "size": 11940,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/d780dcbf0238da4b45e8fe3530368223b83429bd"
+    },
+    {
+      "path": "code/utility/cpg_test.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "30028989fcbb3afbf0bde5a7db353476511df58b",
+      "size": 7075,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/30028989fcbb3afbf0bde5a7db353476511df58b"
+    },
+    {
+      "path": "code/utility/meta.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f16bd0f1070f8f0caf0925ddae4a83faf316236f",
+      "size": 4432,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/f16bd0f1070f8f0caf0925ddae4a83faf316236f"
+    },
+    {
+      "path": "code/utility/pathway.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "57c5aef58a519c78616fac2bdbed96bfccf9c756",
+      "size": 6016,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/57c5aef58a519c78616fac2bdbed96bfccf9c756"
+    },
+    {
+      "path": "code/utility/plot.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8445226430be0f209b6e6000bb3937b7016f07ea",
+      "size": 11077,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/8445226430be0f209b6e6000bb3937b7016f07ea"
+    },
+    {
+      "path": "code/utility/preprocessing.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "00cb3e2bb6556d8d738a6607f96e6e0aeadbeb7f",
+      "size": 22774,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/00cb3e2bb6556d8d738a6607f96e6e0aeadbeb7f"
+    },
+    {
+      "path": "result",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "87d5d7ed361fc3af4c9d589beca74321ee72a751",
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/trees/87d5d7ed361fc3af4c9d589beca74321ee72a751"
+    },
+    {
+      "path": "result/meta_analysis_FHS9_ADNI_results.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "54da302d14a2de4166fb7d59e41d066a2ea626de",
+      "size": 92697198,
+      "url": "https://api.github.com/repos/TransBioInfoLab/blood-dnam-and-incident-dementia/git/blobs/54da302d14a2de4166fb7d59e41d066a2ea626de"
+    }
+  ],
+  "truncated": false
+}

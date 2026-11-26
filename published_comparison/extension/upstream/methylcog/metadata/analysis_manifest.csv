@@ -1,0 +1,28 @@
+file_or_folder,purpose,status,contains_participant_level_data,notes
+README.md,Overview of the repository and scoring instructions,complete,no,Main documentation file
+data_availability.md,Explains which data are not shared and why,complete,no,Clarifies restricted data limitations
+LICENSE,MIT license for repository code,complete,no,Applies to code only
+CITATION.cff,Citation metadata for GitHub,complete,no,Links repository to the published MethylCog paper
+R/score_methylcog.R,R function for calculating MethylCog from DNAm beta values,complete,no,Uses CpG weights and scaling parameters
+inst/extdata/methylcog_29cpg_weights.csv,Published 29-CpG MethylCog weights,complete,no,CpG-level model weights only
+inst/extdata/methylcog_scaling_parameters.csv,Training-set CpG means and SDs for standardization,complete,no,CpG-level scaling parameters only
+inst/extdata/methylcog_score_scalers.csv,Training-set raw-score mean and SD for z-scoring,complete,no,Score-level scaling parameters only
+examples/example_score_methylcog.R,Example script showing how to calculate MethylCog,complete,no,Uses synthetic/example data only
+examples/synthetic_beta_values.csv,Synthetic beta-value data for testing the scoring function,planned,no,Should not contain real participant data
+examples/expected_output.csv,Expected scoring output from synthetic data,planned,no,Useful for checking reproducibility
+metadata/variable_dictionary.csv,Dictionary of variables and file contents,complete,no,Documentation only
+metadata/analysis_manifest.csv,Manifest describing repository files,complete,no,This file
+scripts/00_setup.R,Set up packages paths and analysis environment,planned,no,Should not include local sensitive paths
+scripts/01_candidate_cpg_selection.R,Document candidate CpG selection workflow,planned,no,Should use public CpG/source information only
+scripts/02_dnam_preprocessing_template.R,Template for DNAm preprocessing and QC,planned,no,No raw IDAT or participant data included
+scripts/03_derive_g_factor.R,Template for deriving PCA-based general cognitive ability,planned,no,Requires restricted cognitive data not shared here
+scripts/04_train_methylcog_elastic_net.R,Template for elastic net model training,planned,no,Requires restricted DNAm and cognitive data not shared here
+scripts/05_apply_methylcog_to_test_and_hbi.R,Template for applying MethylCog to validation datasets,planned,no,Requires restricted data not shared here
+scripts/06_criterion_validity_models.R,Template for linear models predicting general cognitive ability,planned,no,Requires restricted data not shared here
+scripts/07_mci_discrimination_models.R,Template for logistic models predicting MCI status,planned,no,Requires restricted diagnosis data not shared here
+scripts/08_grimage_comparison_models.R,Template for comparison with GrimAge,planned,no,Requires restricted GrimAge and covariate data not shared here
+scripts/09_biomarker_mri_exploratory_models.R,Template for biomarker and MRI exploratory models,planned,no,Requires restricted biomarker and MRI data not shared here
+scripts/10_make_tables_figures.R,Template for generating manuscript tables and figures,planned,no,Should avoid exporting participant-level data
+supplementary/selected_29_cpgs_table.csv,Clean annotated table of the 29 selected CpGs,planned,no,Should contain one row per CpG
+supplementary/candidate_558_cpgs_table.csv,Candidate CpG table from published supplement,planned,no,Should contain CpG-level information only
+supplementary/methylcog_model_summary.csv,Summary of model tuning and performance,planned,no,Aggregate/model-level information only

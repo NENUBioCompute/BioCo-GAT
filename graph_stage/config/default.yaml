@@ -1,0 +1,71 @@
+# Full-graph training: minibatch/neighbor knobs from the upstream config are intentionally omitted.
+seed: 20260922
+split:
+  message_ratio: 0.7
+  train_ratio: 0.1
+  val_ratio: 0.1
+  test_ratio: 0.1
+  min_message_members: 2
+  negatives_per_positive: 5
+  degree_bins: 10
+model:
+  hidden_dim: 32
+  output_dim: 16
+  num_layers: 2
+  conv_type: sage
+  heads: 4
+  dropout: 0.2
+  feature_mask_rate: 0.15
+  contrastive_temperature: 0.2
+  relation_gate_temperature: 1.0
+loss:
+  incidence: 1.0
+  attribute: 0.25
+  contrastive: 0.0
+  hierarchy: 0.05
+  hierarchy_margin: 0.2
+  embedding_variance: 0.1
+  embedding_covariance: 0.05
+training:
+  device: auto
+  epochs: 10000
+  pair_chunk_size: 200000
+  contrastive_max_edges: 2048
+  diversity_max_edges: 4096
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  gradient_clip: 5.0
+  patience: 50
+  mixed_precision: true
+baselines:
+  svd_dim: 16
+  random_seeds:
+  - 101
+  - 211
+  - 307
+  - 401
+  - 503
+diagnostics:
+  max_pair_samples: 100000
+  degree_regression_sample: 10000
+biology:
+  required: true
+  retrieval_k:
+  - 5
+  - 10
+  - 20
+  negative_ratio: 5
+gates:
+  min_test_auprc_gain_over_svd: 0.01
+  min_relations_beating_svd: 3
+  max_mean_pairwise_cosine: 0.9
+  min_effective_rank_fraction: 0.25
+  max_degree_r2: 0.5
+  min_biology_pair_auc: 0.6
+  require_biology_validation: true
+knowledge:
+  gene_min_members: 2
+  gene_max_members: 200
+  pathway_min_members: 3
+  pathway_max_members: 200
+  pathway_scope: leaf

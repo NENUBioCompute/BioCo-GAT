@@ -1,0 +1,15 @@
+metric	value
+n_rows.adsp_unmapped_genes.tsv	9
+n_rows.cpg_prior_features_global.tsv	372594
+n_rows.cpg_prior_features_outer_ADNI.tsv	372594
+n_rows.cpg_prior_features_outer_GSE144858.tsv	372594
+n_rows.cpg_prior_features_outer_GSE153712.tsv	372594
+n_rows.edges_cpg_gene.tsv	390508
+n_rows.edges_gene_ad.tsv	65
+n_rows.edges_gene_pathway_all_levels.tsv	158206
+n_rows.edges_gene_pathway_leaf.tsv	56031
+n_rows.gene_xref.tsv	21026
+n_rows.nodes_cpg.tsv	372594
+n_rows.nodes_disease.tsv	1
+n_rows.nodes_gene.tsv	21128
+n_rows.nodes_pathway.tsv	2883

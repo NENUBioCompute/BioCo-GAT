@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+results/
+*.log
+.env
+.env.*
+datasets/adni_labels_20261102/
+datasets/graph_releases/
+work/inputs/fixed_preprocessing_v1/ADNI/
+work/artifacts/
+work/hypergraph_v1/
+published_comparison/external_adni/
+/bioco_comparison/weights/
+/published_comparison/data/
+/work/inputs/fixed_preprocessing_v1/

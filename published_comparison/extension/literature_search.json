@@ -1,0 +1,33 @@
+{
+  "date": "2026-11-01",
+  "scope": "targeted reproducibility search for blood DNAm CN-AD and clearly-labelled score-transfer comparators",
+  "queries": [
+    "Cross-tissue blood brain Alzheimer risk methylation 2022 code",
+    "Alzheimer blood DNA methylation prediction machine learning github methylation risk score",
+    "Alzheimer peripheral blood methylation classifier github",
+    "Blood DNA Methylation Signature for Incident Dementia weights",
+    "MethylCog github",
+    "DNA Methylation Signature of a Lifestyle-based Resilience Index github",
+    "Multi-task deep autoencoder github Alzheimer"
+  ],
+  "platforms": [
+    "web search",
+    "PubMed/Europe PMC",
+    "official publisher supplementary files",
+    "official GitHub repositories",
+    "Zenodo API"
+  ],
+  "included_new_publications": {
+    "Silva_NC2022": "10.1038/s41467-022-32475-x",
+    "MethylCog2026": "10.1002/alz.71421",
+    "RI2025": "10.1186/s13195-025-01733-7"
+  },
+  "screened_not_executed": {
+    "incident_dementia2025": "code obtained; full published weights download failed (publisher403/open archive timeouts)",
+    "Koetsier2024_MMRS": "official core model is 14,687,812,561 bytes; full model not downloaded/executed",
+    "MAPLE2025": "official tasks CVD/T2D/age, not published AD classifier",
+    "AD_DMI2026": "brain tissue; code on reasonable request, no verified public implementation obtained",
+    "MTAE2022": "longitudinal endpoint and input; no executable tree obtained from cited URL"
+  },
+  "not_a_systematic_review": true
+}

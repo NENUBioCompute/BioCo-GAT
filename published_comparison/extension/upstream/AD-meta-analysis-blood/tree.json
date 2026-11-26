@@ -1,0 +1,502 @@
+{
+  "sha": "f1b82975d69ba9dd02117f1a3e44accb296f07cd",
+  "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/trees/f1b82975d69ba9dd02117f1a3e44accb296f07cd",
+  "tree": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "fae8299aeacc95d89cb63617ccaa5351800bf891",
+      "size": 570,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/fae8299aeacc95d89cb63617ccaa5351800bf891"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "79ac7604dd317889a392b0a3272104669dee4e23",
+      "size": 12355,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/79ac7604dd317889a392b0a3272104669dee4e23"
+    },
+    {
+      "path": "code",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "98fc957d7c711678eaca7a32f080198f68bbcc9b",
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/trees/98fc957d7c711678eaca7a32f080198f68bbcc9b"
+    },
+    {
+      "path": "code/ADNI",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2ada7815d3cd11bb4ad5c94592186ac803ccba04",
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/trees/2ada7815d3cd11bb4ad5c94592186ac803ccba04"
+    },
+    {
+      "path": "code/ADNI/ADNI_DMR_analysis_SAS.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2e14e6a7157bfc18617e1becc94e131b7c472a5",
+      "size": 19944,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/f2e14e6a7157bfc18617e1becc94e131b7c472a5"
+    },
+    {
+      "path": "code/ADNI/ADNI_SAS.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2eb417a77746c436658ba14db541fb8e4fd9da9b",
+      "size": 27503,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/2eb417a77746c436658ba14db541fb8e4fd9da9b"
+    },
+    {
+      "path": "code/ADNI/GLMM_models_ADNIdata_all.sas",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9be79b4d0ea350c06e9f3c57c0eaad44f3341ef6",
+      "size": 1317,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/9be79b4d0ea350c06e9f3c57c0eaad44f3341ef6"
+    },
+    {
+      "path": "code/AIBL",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "920f51fe104b19d1f102efdd3fb52e7c6f0997c5",
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/trees/920f51fe104b19d1f102efdd3fb52e7c6f0997c5"
+    },
+    {
+      "path": "code/AIBL/AIBL.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ae99f8bc7405053808415c5930e79373f278f4b9",
+      "size": 24115,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/ae99f8bc7405053808415c5930e79373f278f4b9"
+    },
+    {
+      "path": "code/AIBL/AIBL_DMR.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8013fcf42dd70b6f4d826d9122f44bac2e58009a",
+      "size": 15042,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/8013fcf42dd70b6f4d826d9122f44bac2e58009a"
+    },
+    {
+      "path": "code/Clinical",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "2a1451f6414b2f69ef07e168d638b47c841cfdc4",
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/trees/2a1451f6414b2f69ef07e168d638b47c841cfdc4"
+    },
+    {
+      "path": "code/Clinical/clinical_info.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2cd13e974464a9423c0e31294c80019f643b5b1",
+      "size": 12750,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/d2cd13e974464a9423c0e31294c80019f643b5b1"
+    },
+    {
+      "path": "code/Clinical/clinical_info_brain.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f2177a704f56cb1af8fa338eb71a98a66ecb6d6b",
+      "size": 4141,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/f2177a704f56cb1af8fa338eb71a98a66ecb6d6b"
+    },
+    {
+      "path": "code/DNAm_vs_RNA",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e88acf3ad6974e6b7bf98274e350d9d253180918",
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/trees/e88acf3ad6974e6b7bf98274e350d9d253180918"
+    },
+    {
+      "path": "code/DNAm_vs_RNA/Blood_ADNI_RNA_vs_DMR.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "aa95d7642012312b7c72321317e36fe3ddf6f509",
+      "size": 8499,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/aa95d7642012312b7c72321317e36fe3ddf6f509"
+    },
+    {
+      "path": "code/DNAm_vs_RNA/Blood_ADNI_RNA_vs_cpg.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d7f400fadd91b0dd8b5b7ea126bba86b56c62e26",
+      "size": 8677,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/d7f400fadd91b0dd8b5b7ea126bba86b56c62e26"
+    },
+    {
+      "path": "code/DNAm_vs_RNA/Brain_ROSMAP_RNA_vs_DMR.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17be485b0e29b412557241a0e5293aacf765899f",
+      "size": 9372,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/17be485b0e29b412557241a0e5293aacf765899f"
+    },
+    {
+      "path": "code/DNAm_vs_RNA/Brain_ROSMAP_RNA_vs_cpg.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "794a7d48b849533ee2ff435486ce5a09d593303d",
+      "size": 10262,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/794a7d48b849533ee2ff435486ce5a09d593303d"
+    },
+    {
+      "path": "code/DNAm_vs_RNA/merge_results.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7fb5bea44719ee5bea15f0b8b76d0177e23e75c3",
+      "size": 3701,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/7fb5bea44719ee5bea15f0b8b76d0177e23e75c3"
+    },
+    {
+      "path": "code/Matched_data_ADNI",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1483caf89d5cb02696136af6a180c7e26b67a6a5",
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/trees/1483caf89d5cb02696136af6a180c7e26b67a6a5"
+    },
+    {
+      "path": "code/Matched_data_ADNI/matched_RNA_DNAm_data_and_residuals.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad1462a81f173146987bf88227cd51448ad2746c",
+      "size": 13272,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/ad1462a81f173146987bf88227cd51448ad2746c"
+    },
+    {
+      "path": "code/MethReg",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "5d79a51434ea548c2ebc23f3813565406f5412e4",
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/trees/5d79a51434ea548c2ebc23f3813565406f5412e4"
+    },
+    {
+      "path": "code/MethReg/Blood_MethReg_DMR_cpg.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "83286532b7429d53622884a793b7fbf59cb0bed6",
+      "size": 17304,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/83286532b7429d53622884a793b7fbf59cb0bed6"
+    },
+    {
+      "path": "code/MethReg/Blood_MethReg_DMR_median.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "76c4766956da7b4e211a9c265dd845ade2239718",
+      "size": 17023,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/76c4766956da7b4e211a9c265dd845ade2239718"
+    },
+    {
+      "path": "code/MethReg/Blood_MethReg_cpg.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ded577292cb9af8177d93298fc159059a954e7e7",
+      "size": 12996,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/ded577292cb9af8177d93298fc159059a954e7e7"
+    },
+    {
+      "path": "code/MethReg/Brain_MethReg_cpg.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "385c5a3c97ff0aff8a6c9cc5711b735c53ae422c",
+      "size": 18145,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/385c5a3c97ff0aff8a6c9cc5711b735c53ae422c"
+    },
+    {
+      "path": "code/Overlap_with_AD_associated_genetics_loci",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e8d8e51f80e7483cf1df8931261a8e1c28b5d9ab",
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/trees/e8d8e51f80e7483cf1df8931261a8e1c28b5d9ab"
+    },
+    {
+      "path": "code/Overlap_with_AD_associated_genetics_loci/Overlap_with_AD_associated_genetics_loci.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c6610d9a5acc8f09b7f618a52d4a0b5ea716a1c7",
+      "size": 6908,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/c6610d9a5acc8f09b7f618a52d4a0b5ea716a1c7"
+    },
+    {
+      "path": "code/TWAS_pathway_analysis",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c634f43fcda5ac53baf773127fa4028b11371e6e",
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/trees/c634f43fcda5ac53baf773127fa4028b11371e6e"
+    },
+    {
+      "path": "code/TWAS_pathway_analysis/TWAS_approach_blood_PCA.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7661d1d4b3da09965057d0edfcc050a2164e9126",
+      "size": 6723,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/7661d1d4b3da09965057d0edfcc050a2164e9126"
+    },
+    {
+      "path": "code/TWAS_pathway_analysis/TWAS_approach_brain_PCA.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "983a0a75878d9c5440605f8d182fa751dfa7ffdb",
+      "size": 9160,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/983a0a75878d9c5440605f8d182fa751dfa7ffdb"
+    },
+    {
+      "path": "code/TWAS_pathway_analysis/TWAS_approach_merge_brain_vs_blood.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "cf47a7be9be57c7585c0bd04ede6e7661ec4e8f4",
+      "size": 5121,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/cf47a7be9be57c7585c0bd04ede6e7661ec4e8f4"
+    },
+    {
+      "path": "code/TWAS_pathway_analysis/TWAS_genes_diff_expresed_blood.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "95189ff15d30476e582653d03763b5b4a5814dc7",
+      "size": 10555,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/95189ff15d30476e582653d03763b5b4a5814dc7"
+    },
+    {
+      "path": "code/TWAS_pathway_analysis/TWAS_genes_diff_expresed_brain.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f8e3d31530590189ec8ca6b0f373fd5ef79a4d55",
+      "size": 6714,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/f8e3d31530590189ec8ca6b0f373fd5ef79a4d55"
+    },
+    {
+      "path": "code/TWAS_pathway_analysis/go_brain_vs_blood_permutation.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ed8e281198b65f68f30c09f669d27dea75fc69e5",
+      "size": 7630,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/ed8e281198b65f68f30c09f669d27dea75fc69e5"
+    },
+    {
+      "path": "code/TWAS_pathway_analysis/jaccard_idx.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1679c546bb7940dc2e0fca0fb89b5b3861feea9b",
+      "size": 8900,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/1679c546bb7940dc2e0fca0fb89b5b3861feea9b"
+    },
+    {
+      "path": "code/TWAS_pathway_analysis/pathway_analysis.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "db1159c8c202a5011e9d4571c18cdcaae9783fd0",
+      "size": 3073,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/db1159c8c202a5011e9d4571c18cdcaae9783fd0"
+    },
+    {
+      "path": "code/annotations",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bb63fbc3a4378e0f75ae68569644e1da57ea28e9",
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/trees/bb63fbc3a4378e0f75ae68569644e1da57ea28e9"
+    },
+    {
+      "path": "code/annotations/Nassser study selected biosamples.xlsx",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b871d5888d979e2cf4170728d0de746eba944588",
+      "size": 11971,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/b871d5888d979e2cf4170728d0de746eba944588"
+    },
+    {
+      "path": "code/annotations/annotate_enhancer.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "bb596ccce4eae9eb2cdc0a69610dbfa8e6c0b9c2",
+      "size": 4981,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/bb596ccce4eae9eb2cdc0a69610dbfa8e6c0b9c2"
+    },
+    {
+      "path": "code/annotations/create_great_annotation.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2a4904d069cd08bb387d27b69cb88ce88bc0a7b",
+      "size": 2211,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/d2a4904d069cd08bb387d27b69cb88ce88bc0a7b"
+    },
+    {
+      "path": "code/cor_AD_associated_methylation_blood_brain",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "b8eeb4031b001450a7e0a203eeab1eab61ce21ab",
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/trees/b8eeb4031b001450a7e0a203eeab1eab61ce21ab"
+    },
+    {
+      "path": "code/cor_AD_associated_methylation_blood_brain/Forest_plot_DMRs_Cpgs.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "3c445c47500d620395c973c5f40ea04be2d87e43",
+      "size": 3469,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/3c445c47500d620395c973c5f40ea04be2d87e43"
+    },
+    {
+      "path": "code/cor_AD_associated_methylation_blood_brain/brain_blood_table.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "c087e4d06861a5323b08a4fe62212e1fb209c436",
+      "size": 3983,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/c087e4d06861a5323b08a4fe62212e1fb209c436"
+    },
+    {
+      "path": "code/cor_AD_associated_methylation_blood_brain/cor_methylation_changes_brain_and_blood.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e7cc55cc943d70231aff537aa0bce4b214129af1",
+      "size": 10073,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/e7cc55cc943d70231aff537aa0bce4b214129af1"
+    },
+    {
+      "path": "code/cor_AD_associated_methylation_blood_brain/cpg_at_RIN3_forest_plot.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "17fdca74096e86ddca23f77040a12173d5467171",
+      "size": 4033,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/17fdca74096e86ddca23f77040a12173d5467171"
+    },
+    {
+      "path": "code/cor_AD_associated_methylation_blood_brain/cpg_at_RIN3_scatter_plot.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9dc6e87400b642f9630699e9671330294112fb51",
+      "size": 4864,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/9dc6e87400b642f9630699e9671330294112fb51"
+    },
+    {
+      "path": "code/cross_tissue_meta_analysis",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "7320dbf65a2a39a7d19a2ab7faa166af393fd315",
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/trees/7320dbf65a2a39a7d19a2ab7faa166af393fd315"
+    },
+    {
+      "path": "code/cross_tissue_meta_analysis/cross_tissue_meta_analysis.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c8c61d771e30a9850a03250d2b6ec99d9082b17",
+      "size": 7801,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/2c8c61d771e30a9850a03250d2b6ec99d9082b17"
+    },
+    {
+      "path": "code/cross_tissue_meta_analysis/cross_tissue_meta_analysis_DMR.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "f80df3b54a152693c51ad59f1de0e6f8c4baeb0f",
+      "size": 6796,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/f80df3b54a152693c51ad59f1de0e6f8c4baeb0f"
+    },
+    {
+      "path": "code/manhattan_plot",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ea4fc552acf029885929391fed7a753672fe71ec",
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/trees/ea4fc552acf029885929391fed7a753672fe71ec"
+    },
+    {
+      "path": "code/manhattan_plot/ggmiami.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2c42787585ee61585e8582631d90a6b909bb7745",
+      "size": 11966,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/2c42787585ee61585e8582631d90a6b909bb7745"
+    },
+    {
+      "path": "code/manhattan_plot/manhattan_plot.R",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "4e240554bf37554b5b718fa3bf95e74433cb63c6",
+      "size": 5784,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/4e240554bf37554b5b718fa3bf95e74433cb63c6"
+    },
+    {
+      "path": "code/meta-analysis",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "4721ffa8efcfe77cdd36b6f2e41a7a57190fff08",
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/trees/4721ffa8efcfe77cdd36b6f2e41a7a57190fff08"
+    },
+    {
+      "path": "code/meta-analysis/meta-analysis-two-cohorts_glm.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9ca9cfb58a65f13649780b32b3d2fbbbef78bc53",
+      "size": 9831,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/9ca9cfb58a65f13649780b32b3d2fbbbef78bc53"
+    },
+    {
+      "path": "code/meta-analysis/meta-analysis-two-cohorts_glm_DMR.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "caefde38ab213f460673072d7cd73b053f408b62",
+      "size": 7761,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/caefde38ab213f460673072d7cd73b053f408b62"
+    },
+    {
+      "path": "code/others",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ae73d15d6250157169d8b1bfc5229cd6fdb0bef4",
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/trees/ae73d15d6250157169d8b1bfc5229cd6fdb0bef4"
+    },
+    {
+      "path": "code/others/figure2_numbers.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e52c75d27fc9f68c1957657c99984eed8626f5ae",
+      "size": 3657,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/e52c75d27fc9f68c1957657c99984eed8626f5ae"
+    },
+    {
+      "path": "code/validation",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "47a10fd39fae7271c912c330486919faa9be5bf4",
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/trees/47a10fd39fae7271c912c330486919faa9be5bf4"
+    },
+    {
+      "path": "code/validation/Evaluating_effect_of_APOE.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e22aefefa987fa94206ea9c724323d91372561c7",
+      "size": 10396,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/e22aefefa987fa94206ea9c724323d91372561c7"
+    },
+    {
+      "path": "code/validation/out_of_sample_validation.Rmd",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "84962d9d13d1f625766e57d0d4972d67a2397471",
+      "size": 18188,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/84962d9d13d1f625766e57d0d4972d67a2397471"
+    },
+    {
+      "path": "results",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "43485e8463cc8f1b444bee7cac41fa825756b623",
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/trees/43485e8463cc8f1b444bee7cac41fa825756b623"
+    },
+    {
+      "path": "results/cross_tissue_meta_analysis_glm_using_AD_vs_CN_single_cpg.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "97433a79a397966208b3f2648705863d6506d0c1",
+      "size": 66289401,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/97433a79a397966208b3f2648705863d6506d0c1"
+    },
+    {
+      "path": "results/meta_analysis_glm_fixed_effect_ADNI_and_AIBL_AD_vs_CN_single_cpg_annotated.csv",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "874e88953dbc2ce5f4b19823b472c28b089eeccd",
+      "size": 71061286,
+      "url": "https://api.github.com/repos/TransBioInfoLab/AD-meta-analysis-blood/git/blobs/874e88953dbc2ce5f4b19823b472c28b089eeccd"
+    }
+  ],
+  "truncated": false
+}

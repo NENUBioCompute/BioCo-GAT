@@ -1,0 +1,23 @@
+variable,description,type,source_or_file,notes
+CpG,CpG probe identifier,character,methylcog_29cpg_weights.csv; methylcog_scaling_parameters.csv,One row per CpG included in the MethylCog score
+weight,Elastic net regression weight for each CpG,numeric,methylcog_29cpg_weights.csv,Used to calculate the raw MethylCog score
+training_mean,Training-set mean beta value for each CpG,numeric,methylcog_scaling_parameters.csv,Used to standardize CpG beta values before scoring
+training_sd,Training-set standard deviation for each CpG,numeric,methylcog_scaling_parameters.csv,Used to standardize CpG beta values before scoring
+mu_score,Training-set mean of the raw CpG-only MethylCog score,numeric,methylcog_score_scalers.csv,Used to convert raw MethylCog to z-scaled MethylCog
+sd_score,Training-set standard deviation of the raw CpG-only MethylCog score,numeric,methylcog_score_scalers.csv,Used to convert raw MethylCog to z-scaled MethylCog
+sample_id,Sample identifier,character,score_methylcog.R output,User-provided or automatically generated identifier
+methylcog_raw,Raw weighted MethylCog score,numeric,score_methylcog.R output,Calculated as the weighted sum of standardized CpG beta values
+methylcog_z,Z-scaled MethylCog score,numeric,score_methylcog.R output,Standardized using mu_score and sd_score
+n_cpgs_expected,Number of CpGs expected for scoring,integer,score_methylcog.R output,Should equal 29 for the published MethylCog score
+n_cpgs_available,Number of expected CpGs available in the input dataset,integer,score_methylcog.R output,Used to check completeness of scoring
+n_cpgs_missing,Number of expected CpGs missing from the input dataset,integer,score_methylcog.R output,Used to flag incomplete CpG coverage
+percent_cpgs_missing,Percentage of expected CpGs missing from the input dataset,numeric,score_methylcog.R output,Calculated as n_cpgs_missing divided by n_cpgs_expected times 100
+g,General cognitive ability score,numeric,analysis scripts only,PCA-derived cognitive outcome used in the original manuscript; not included in this repository
+MCI,Mild cognitive impairment status,binary,analysis scripts only,Participant-level diagnosis variable used in original analyses; not included in this repository
+age,Age in years,numeric,analysis scripts only,Covariate used in original analyses; not included in this repository
+sex,Participant sex,categorical,analysis scripts only,Covariate used in original analyses; not included in this repository
+education,Years of education,numeric,analysis scripts only,Covariate used in original analyses; not included in this repository
+APOE_e4,APOE epsilon 4 carrier status,binary,analysis scripts only,Sensitivity-analysis variable used in original analyses; not included in this repository
+GrimAge,DNAm GrimAge estimate,numeric,analysis scripts only,Comparator epigenetic aging measure used in original analyses; not included in this repository
+ADRD_biomarker,Plasma Alzheimer disease and related dementia biomarker,numeric,analysis scripts only,Placeholder for plasma biomarker variables used in exploratory analyses; not included in this repository
+MRI_measure,Structural MRI-derived variable,numeric,analysis scripts only,Placeholder for MRI variables used in exploratory analyses; not included in this repository
