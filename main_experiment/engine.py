@@ -197,6 +197,8 @@ def execute(args):
     args.device=('cuda' if torch.cuda.is_available() else 'cpu') if args.device=='auto' else args.device
     if args.device=='cuda' and not torch.cuda.is_available():raise ValueError('CUDA unavailable')
     frame,x,names,manifest=load_data(args.data);data_check(frame)
+    if (manifest.get('demo_only') or manifest.get('synthetic_fixture')) and args.profile!='smoke':
+        raise ValueError('Demo and synthetic inputs require --profile smoke')
     if args.command=='check':
         print(frame.groupby(['cohort','label']).size().to_string());return
     torch.set_num_threads(args.cpu_threads)

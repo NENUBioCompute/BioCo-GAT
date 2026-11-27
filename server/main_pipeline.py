@@ -30,14 +30,15 @@ def input_hashes(data):
     return {'manifest.json':sha(data/'manifest.json'),**{rel:sha(data/rel) for rel in manifest['files']}}
 def initialize(a):
     root=run_root(a.run_id);check(not root.exists(),'Use a NEW run ID')
-    data=(a.data or ROOT/'datasets/geo_public_prior_server_20261106_v1/bioco_portable').resolve()
+    default='datasets/geo_class_balanced_demo_v1/bioco_portable' if a.profile=='smoke' else 'datasets/geo_public_prior_server_20261106_v1/bioco_portable'
+    data=(a.data or ROOT/default).resolve()
     release=None
     if a.graph_release:
         check(a.data is None,'Use --data or --graph-release, not both')
         release=a.graph_release.resolve();m=verify_release(release);data=release/m['packages']['bioco_portable']
     check((data/'manifest.json').is_file(),'Prepared inputs missing at '+str(data)+'. Use the bundled GEO package or --data for a locally authorized package; see README.')
     frame,_,_,manifest=engine.load_data(data)
-    check(not manifest.get('synthetic_fixture') or a.profile=='smoke','Synthetic fixtures require --profile smoke')
+    check(not (manifest.get('synthetic_fixture') or manifest.get('demo_only')) or a.profile=='smoke','Synthetic fixtures and demo datasets require --profile smoke')
     config=vars(engine.parser().parse_args(['train','--data',str(data),'--output',str(root/'01_main')]))
     config.update(seeds=a.seeds,device=a.device,profile=a.profile)
     if a.profile=='smoke':config.update(features=16,epochs=1,views=['raw'])
@@ -98,6 +99,8 @@ def main():
     if a.command=='test':
         call(root,'unit_tests',sys.executable,'-m','pytest','-q','-p','no:cacheprovider',ROOT/'main_experiment/tests',ROOT/'bioco_comparison/vendor/test_bioco.py');return
     if a.command=='accept':accept(root,c);return
+    if a.stage in ['interpretation','enrichment']:
+        check(not read(Path(c['data'])/'manifest.json').get('demo_only'),'Interpretation/enrichment require the full regional input package')
     if a.stage in ['main','train','evaluate','report']:
         write(root/'completion.json',dict(complete=False,formal=c['formal'],run_id=c['run_id'],independent_acceptance=False))
         for stage in ['train','evaluate','report'] if a.stage=='main' else [a.stage]:call(root,stage,*model_command(c,stage))

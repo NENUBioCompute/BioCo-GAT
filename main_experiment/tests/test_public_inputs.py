@@ -43,7 +43,7 @@ def test_default_package_uses_selected_graph_prior(tmp_path,monkeypatch):
     expected=root/'datasets/geo_public_prior_server_20261106_v1/bioco_portable'
     if not expected.exists():pytest.skip('Distributed input package is not installed')
     monkeypatch.setattr(pipeline,'run_root',lambda name:tmp_path/'run')
-    pipeline.initialize(SimpleNamespace(run_id='selected_graph',data=None,graph_release=None,profile='smoke',device='cpu',seeds=[17],features=None,epochs=None))
+    pipeline.initialize(SimpleNamespace(run_id='selected_graph',data=None,graph_release=None,profile='formal',device='cpu',seeds=[17],features=None,epochs=None))
     c=pipeline.read(tmp_path/'run/run.json')
     assert Path(c['data'])==expected
     assert c['graph_prior']['name']=='prior_server_20261106_v1'

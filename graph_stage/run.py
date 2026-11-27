@@ -26,6 +26,7 @@ def initialize(a):
     if prepared:
         from prepare_stage.run import verify
         prepared=prepared.resolve();m=verify(prepared)
+        check(not m.get('demo_only') or profile=='smoke','Demo Prepare outputs require a smoke graph run')
         check(config['knowledge']==read(prepared/'experiment.json')['config']['workspace']['hypergraph'],
               'Graph knowledge settings must match the accepted Prepare configuration')
         raw=prepared

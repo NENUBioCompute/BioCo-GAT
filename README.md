@@ -74,11 +74,46 @@ datasets/geo_public_prior_server_20261106_v1/bioco_portable/
 
 **This package contains no ADNI participants.** The participant table and matrix contain only the two GEO cohorts. The data format version is `geo_public_v1`; the default graph prior is **`prior_server_20261106_v1`**, with an embedding shape of **21,041 × 16**. Provenance fingerprints and the graph prior version are recorded in `manifest.json`. Filtering participant cohorts does not change the upstream discovery history of the graph priors.
 
-Training starts from these processed inputs. Processing raw IDAT files requires separate preprocessing and regional feature preparation; this repository does not include a complete pipeline from IDAT files to every model input. See the [data provenance and dependency documentation (Chinese)](docs/DATA_LINEAGE_CN.md) for input sources.
+Training starts from these processed inputs. Processing raw IDAT files requires separate preprocessing and regional feature preparation; this repository does not include a complete pipeline from IDAT files to every model input. 
 
 If your input package is stored elsewhere, specify its location with `--data` when initializing an experiment, as shown in Section 3.
 
-### 2.2 Obtaining ADNI data (optional)
+### 2.2 Small, class-balanced demonstration data
+
+The repository includes a real GEO sample subset for testing the workflow without downloading the full CpG matrices. Samples are selected by diagnosis, without replacement, using random seed **17**: **10 CN and 10 AD participants from each cohort**, or **40 participants in total**. All 372,594 CpGs are retained for each selected participant; no CpG columns or methylation values are truncated or refitted.
+
+| Included data | Location | Size / scope |
+| --- | --- | --- |
+| GSE153712 CpG demo | [beta_common.npy](work/inputs/class_balanced_demo_v1/GSE153712/beta_common.npy) | 20 participants; about 28.4 MiB |
+| GSE144858 CpG demo | [beta_common.npy](work/inputs/class_balanced_demo_v1/GSE144858/beta_common.npy) | 20 participants; about 28.4 MiB |
+| Demo phenotypes and probe order | [CpG demo directory](work/inputs/class_balanced_demo_v1/) | Aligned phenotype tables, common probes, selected sample IDs, and checksums |
+| Matching regional demo | [Regional demo package](datasets/geo_class_balanced_demo_v1/bioco_portable/) | The same 40 participants, all 33,502 regions, and the default graph prior |
+
+**How to obtain the demo:** clone this repository or download its ZIP archive and extract it. These files are included directly in the repository and do not require ADNI access or a separate data download. Do not rename the input directories or change the file order recorded in the manifests.
+
+Run a quick end-to-end check after installing the dependencies:
+
+```bash
+python server/pipeline.py init --run-id geo_demo_001 --profile smoke --device cpu --seeds 17
+python server/pipeline.py preflight --run-id geo_demo_001
+python server/pipeline.py run --run-id geo_demo_001
+```
+
+The smoke profile selects the 40-participant regional demo by default. It trains BioCo-GAT, evaluates it on the GSE144858 demo participants, generates a report, and independently validates the outputs. **This deliberately small, class-balanced subset is for demonstration only. Its performance is not a reproduction of the paper or a formal estimate of model generalization.** Formal mode rejects demo-only input packages.
+
+The CpG demo can also check the Prepare export step:
+
+```bash
+python scripts/prepare_workspace.py --config config/pipeline_demo.yaml --run-id demo_prepare_001 --stage export
+```
+
+This writes aligned demonstration inputs to `results/demo_prepare_001/00_prepare/`. Reducing participant count does not reduce the full CpG graph size. Demo Prepare outputs cannot initialize a formal graph run.
+
+The full CpG matrices under `work/inputs/preprocessing_v1/` are not tracked in Git. They are not required for the main experiment, which reads the bundled regional package in Section 2.1. That full regional package remains the default for formal mode. For a smoke check on the full regional package, explicitly pass `--data datasets/geo_public_prior_server_20261106_v1/bioco_portable`.
+
+Original cohort data are available through [GEO GSE153712](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE153712) and [GEO GSE144858](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE144858). Those downloads require preprocessing before they can replace the processed matrices; they are not drop-in replacements for these inputs. See the provenance documentation for the preprocessing requirements.
+
+### 2.3 Obtaining ADNI data 
 
 1. Visit the [official ADNI data access page](https://adni.loni.usc.edu/data-samples/adni-data/) and review the Data Use Agreement and publication policies.
 2. Select **Apply for Access through IDA** and submit your institutional information and proposed research use. Once approved, sign in to the [LONI Image and Data Archive (IDA)](https://ida.loni.usc.edu/) to download the data.
@@ -89,7 +124,7 @@ Follow the ADNI Data Use Agreement and keep credentials and participant data in 
 
 To evaluate ADNI, prepare a local three-cohort input package using diagnosis revision `adni_labels_20261102`, then create a separate experiment with `init --data "/path/to/authorized/bioco_portable"`. Raw ADNI downloads cannot be used directly as files in the GEO input package. The program identifies external evaluation cohorts from the input package; reporting and validation support both the two-cohort GEO package and the authorized three-cohort package.
 
-### 2.3 ADNI labels and sample selection
+### 2.4 ADNI labels and sample selection
 
 ADNI inputs use diagnosis revision `adni_labels_20261102`. Sample-specific correction rules are stored in `bioco_comparison/vendor/adni_diagnosis_corrections.json`.
 
@@ -152,7 +187,7 @@ python server/pipeline.py init --run-id bioco_smoke_001 --profile smoke --device
 python server/pipeline.py run --run-id bioco_smoke_001
 ```
 
-The smoke profile uses 16 regions, one training epoch, and the raw view to check the execution pipeline. It still requires a valid input package. Outputs are labeled as smoke and must not be used as formal experimental results.
+The smoke profile uses the bundled 40-participant demo, 16 selected regions, one training epoch, and the raw view. Outputs are labeled as smoke and must not be used as formal experimental results. See Section 2.2 for data access and a single-seed quick start.
 
 ## 4. Viewing results
 

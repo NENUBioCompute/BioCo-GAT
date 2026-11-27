@@ -41,9 +41,17 @@ def main_model(a):
     a.methods=['bioco_gat'];a.seeds=spec['settings']['seeds']
     inventory=pd.read_csv(run/'patient_inventory.csv')
     cohorts=check_cohorts(inventory,spec['input_manifest'])
-    expected_cohorts={(co,label):n for co in cohorts for label,n in LABEL_COUNTS[co].items()}
+    demo=spec['input_manifest'].get('demo_only',False)
+    if demo or spec['input_manifest'].get('synthetic_fixture'):
+        require(spec['settings'].get('profile')=='smoke','Demo/synthetic outputs cannot be accepted as formal')
+    if demo:
+        counts=spec['input_manifest']['cohort_counts']
+        require(set(counts)==set(cohorts) and all(set(counts[co])=={'0','1'} for co in cohorts),'Invalid demo cohort declaration')
+        expected_cohorts={(co,int(label)):int(n) for co in cohorts for label,n in counts[co].items()}
+        require(all(n>0 for n in expected_cohorts.values()),'Empty demo diagnosis class')
+    else:expected_cohorts={(co,label):n for co in cohorts for label,n in LABEL_COUNTS[co].items()}
     expected_n=sum(expected_cohorts.values())
-    external_counts={co:sum(LABEL_COUNTS[co].values()) for co in cohorts if co!='GSE153712'}
+    external_counts={co:sum(n for (name,label),n in expected_cohorts.items() if name==co) for co in cohorts if co!='GSE153712'}
     require(len(inventory)==expected_n and inventory.entity_id.is_unique and inventory.sample_key.is_unique,'Invalid patient inventory')
     require(set(spec['external'])==set(external_counts),'Declared external scope mismatch')
     require(inventory.groupby(['cohort','label']).size().to_dict()==expected_cohorts,'Cohort/label counts changed')
@@ -64,7 +72,9 @@ def main_model(a):
             aligned=inventory.set_index('sample_key').loc[pred.sample_key]
             require(np.array_equal(aligned.label.to_numpy(),pred.label.to_numpy()),'Prediction labels differ from inventory')
             require(np.array_equal(aligned.cohort.to_numpy(),pred.cohort.to_numpy()),'Prediction cohorts differ from inventory')
-            for phase,key,n in [('source_train','train_keys',296),('source_validation','validation_keys',75)]:
+            source_n=sum(n for (co,label),n in expected_cohorts.items() if co=='GSE153712')
+            validation_n=int(np.ceil(.2*source_n))
+            for phase,key,n in [('source_train','train_keys',source_n-validation_n),('source_validation','validation_keys',validation_n)]:
                 selected=pred[pred.phase.eq(phase)]
                 require(len(selected)==n and selected.cohort.eq('GSE153712').all() and set(selected.sample_key)==set(lock[key]),'Source split mismatch')
             require(set(lock['train_keys']).isdisjoint(lock['validation_keys']),'Train/validation overlap')

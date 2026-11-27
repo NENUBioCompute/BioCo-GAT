@@ -36,6 +36,8 @@ def context(config, run_id=None):
     for key in ['preprocessed_input_dir', 'source_knowledgebase_dir', 'prepared_input_dir']:
         if key in cfg['workspace']:
             cfg['workspace'][key] = str(upstream.resolve(ROOT, cfg['workspace'][key]))
+    demo=Path(cfg['workspace'].get('prepared_input_dir','.'))/'demo_manifest.json'
+    if demo.exists() and read(demo).get('demo_only'):cfg['workspace']['demo_only']=True
     for key, sub in [('export_dir', 'inputs'), ('knowledgebase_dir', 'knowledgebase'), ('hypergraph_dir', 'hypergraph')]:
         cfg['workspace'][key] = str(base/sub)
     cfg['workspace']['validation_report'] = str(base/'workspace_validation.json')
@@ -108,6 +110,7 @@ def input_hashes(cfg):
     w = cfg['workspace']; paths = [REGISTRY]
     if w.get('input_mode', 'fixed') == 'exported':
         source = Path(w['prepared_input_dir']); paths.append(source/'common_probes.tsv')
+        if (source/'demo_manifest.json').exists():paths.append(source/'demo_manifest.json')
         for cohort in w['cohorts']:
             paths.extend([source/cohort/'beta_common.npy', source/cohort/'pheno.csv'])
     else:
@@ -180,7 +183,7 @@ def prepare(config, stage='all', overwrite=False, run_id=None):
         if step=='validate':
             all_files={}
             for s in stages:all_files.update(read(base/'state'/f'{s}.json')['files'])
-            write(base/'acceptance.json',{'ok':True,'diagnosis_revision':REVISION,'files':all_files,'code_sha256':sources()})
+            write(base/'acceptance.json',{'ok':True,'diagnosis_revision':REVISION,'demo_only':bool(cfg['workspace'].get('demo_only')),'files':all_files,'code_sha256':sources()})
     return base
 
 

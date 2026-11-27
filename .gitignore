@@ -2,16 +2,23 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 .venv/
-results/
+/results/
 *.log
 .env
 .env.*
 datasets/adni_labels_20261102/
 datasets/graph_releases/
-work/inputs/fixed_preprocessing_v1/ADNI/
+work/inputs/preprocessing_v1/ADNI/
 work/artifacts/
 work/hypergraph_v1/
 published_comparison/external_adni/
+
+# Full CpG inputs remain local; the class-balanced demo is distributed instead.
+/work/inputs/preprocessing_v1/
+
+# Resources not required by the default BioCo-GAT main experiment.
 /bioco_comparison/weights/
-/published_comparison/data/
-/work/inputs/fixed_preprocessing_v1/
+/published_comparison/data/*.npy
+
+# Keep the current default regional package; older local input versions stay local.
+/datasets/geo_public_v1/

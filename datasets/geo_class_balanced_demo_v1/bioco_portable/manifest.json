@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "data_revision": "geo_public_v1",
+  "input_scope": "geo_public",
+  "demo_only": true,
+  "profile": "smoke",
+  "patients": 40,
+  "regions": 33502,
+  "sampling": {
+    "seed": 17,
+    "per_class_per_cohort": 10,
+    "classes": [
+      "CN",
+      "AD"
+    ],
+    "selection": "Without replacement; original row order retained; all CpGs/regions retained"
+  },
+  "cohort_counts": {
+    "GSE144858": {
+      "0": 10,
+      "1": 10
+    },
+    "GSE153712": {
+      "0": 10,
+      "1": 10
+    }
+  },
+  "inherited_graph_prior": {
+    "name": "prior_server_20261106_v1",
+    "checkpoint_sha256": "1afd2d2646f01b30e088b24f522d345b6a9ecb20fc3d89efbb9d5d67934dc301",
+    "embedding_sha256": "9878fb6ccd595010b3332e5bfe4e553add61f4931529d0750d791b693f2fc53d",
+    "note": "Exact frozen graph inputs inherited from the source package; no new graph training or acceptance."
+  },
+  "provenance": {
+    "operation": "Exact class-balanced row subset for demonstration only; no refitting",
+    "source_manifest_sha256": "97d0646d9ac274d3f949fafea36f647e7474f66d1399556c7dc833b183fbd68a"
+  },
+  "files": {
+    "patients.csv": "3e818422c049de68e549602c11ab13a31defacc0d164107fcf6b146fbd127f84",
+    "region_names.npy": "545c2313b6cf6d7411476ea5d2090da38b131a4a9c0bed4041a8f0ff81487926",
+    "regions.npy": "1299f0812afbdf3e16f3acf04111c70e5b2a07e049da3dc4afaf55a27e864e71",
+    "results/relational_multiscale_complete/graph/hyperedge_embeddings.npz": "9878fb6ccd595010b3332e5bfe4e553add61f4931529d0750d791b693f2fc53d",
+    "work/relational_multiscale_complete/knowledge_base/integrated_v1/edges_gene_pathway_leaf.tsv": "eb15ec365c5bdc7f80dee30e451f54a7f9cdfab1e7f54d1ddbcdf7aa9be96617",
+    "work/relational_multiscale_complete/knowledge_base/integrated_v1/gene_xref.tsv": "5f8a50f71445ff2db2a03a069cecec4d5423491b3b42c913fd1ad912b13e49b7"
+  }
+}

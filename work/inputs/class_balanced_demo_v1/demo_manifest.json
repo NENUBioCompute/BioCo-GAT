@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "demo_only": true,
+  "profile": "smoke",
+  "sampling": {
+    "seed": 17,
+    "per_class_per_cohort": 10,
+    "classes": [
+      "CN",
+      "AD"
+    ],
+    "selection": "Without replacement; original row order retained; all CpGs/regions retained"
+  },
+  "cohorts": {
+    "GSE153712": {
+      "source_rows": [
+        4,
+        12,
+        30,
+        43,
+        63,
+        68,
+        102,
+        110,
+        137,
+        146,
+        175,
+        185,
+        223,
+        230,
+        244,
+        245,
+        276,
+        288,
+        305,
+        367
+      ],
+      "sample_ids": [
+        "GSM4649393",
+        "GSM4649402",
+        "GSM4649424",
+        "GSM4649441",
+        "GSM4649474",
+        "GSM4649484",
+        "GSM4649566",
+        "GSM4649580",
+        "GSM4649636",
+        "GSM4649656",
+        "GSM4649722",
+        "GSM4649734",
+        "GSM4649811",
+        "GSM4649821",
+        "GSM4649838",
+        "GSM4649840",
+        "GSM4649884",
+        "GSM4649908",
+        "GSM4649951",
+        "GSM4650109"
+      ],
+      "diagnosis_counts": {
+        "AD": 10,
+        "CN": 10
+      },
+      "n_cpgs": 372594
+    },
+    "GSE144858": {
+      "source_rows": [
+        25,
+        27,
+        28,
+        48,
+        56,
+        58,
+        69,
+        79,
+        80,
+        93,
+        96,
+        97,
+        102,
+        108,
+        135,
+        138,
+        141,
+        156,
+        167,
+        171
+      ],
+      "sample_ids": [
+        "GSM4299242",
+        "GSM4299244",
+        "GSM4299245",
+        "GSM4299365",
+        "GSM4299380",
+        "GSM4299382",
+        "GSM4299395",
+        "GSM4299419",
+        "GSM4299423",
+        "GSM4299456",
+        "GSM4299459",
+        "GSM4299463",
+        "GSM4299470",
+        "GSM4299479",
+        "GSM4299575",
+        "GSM4299578",
+        "GSM4299582",
+        "GSM4299637",
+        "GSM4299657",
+        "GSM4299664"
+      ],
+      "diagnosis_counts": {
+        "CN": 10,
+        "AD": 10
+      },
+      "n_cpgs": 372594
+    }
+  },
+  "source_sha256": {
+    "GSE153712/pheno.csv": "e8a4f779543b6c46411f22e261f1fc812e45acf777e053342a672a7169e82dfa",
+    "GSE153712/beta_common.npy": "4d98b28f43e38aba6477144f97f4ce4deb7beef3788e6eb67b520c72b5fa5e7a",
+    "GSE144858/pheno.csv": "c364e9b616099c77d442a97fd4596e3f24c16a3b9a7af9f8ab2d247870b8796e",
+    "GSE144858/beta_common.npy": "1c7fa8310383fe0992a4c58eeb2506754b1e5514f6435b3edbc9e77aa8c85b24",
+    "common_probes.tsv": "e6b0b1fc41340feea63578f854c0be7ea2c5510c18050581c200010172132e18"
+  },
+  "files": {
+    "common_probes.tsv": "e6b0b1fc41340feea63578f854c0be7ea2c5510c18050581c200010172132e18",
+    "GSE144858/beta_common.npy": "feee1b05edeb9ddb6427bf672635d6a136fc0a61a8156f3f23aa01b2011ceac2",
+    "GSE144858/pheno.csv": "681f625995b92287e8a717635c7547864d0e4bd0042c388226e16fe939bf6dc0",
+    "GSE153712/beta_common.npy": "b6889fdc1187414685bd9927e65b0dc1310730cdba57807c2231d1422f1d4e73",
+    "GSE153712/pheno.csv": "3861959e7d62430a4abdfb8e1b88a0101441aff492ad265478da98c521d46d71"
+  }
+}
