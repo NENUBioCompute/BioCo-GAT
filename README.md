@@ -1,12 +1,13 @@
 # BioCo-GAT
 
-BioCo-GAT (Biologically Informed Context-conditioned Graph Attention Network) distinguishes cognitively normal (CN) individuals from individuals with Alzheimer's disease (AD) using blood DNA methylation and clinical background information. The model integrates regional methylation features, gene and pathway priors, age, and blood cell composition in a graph attention network.
+**BioCo-GAT** (Biologically Informed Context-conditioned Graph Attention Network) distinguishes cognitively normal (CN) individuals from individuals with Alzheimer's disease (AD) using  peripheral blood DNA methylation and clinical background information. The model integrates regional methylation features, gene and pathway priors, age, and blood cell composition in a graph attention network.
 
 This project provides input preparation, knowledge graph construction and pretraining, model training, external evaluation, independent output validation, and optional interpretation and enrichment analysis.
+---
 
 ## Workflow
 
-```text
+```bash
 Prepare regional methylation, clinical information, and graph priors
                               |
 Split GSE153712 into source training and validation sets
@@ -37,9 +38,15 @@ Install the PyTorch build appropriate for your hardware, then install the projec
 
 ```bash
 python -m pip install -r server/requirements.txt
+
 ```
 
 The main dependencies include NumPy, pandas, SciPy, scikit-learn, PyTorch, torch-geometric, and matplotlib. Run all commands below from the project root, with `python` pointing to the environment containing these dependencies.
+
+You can clone this repository using the following command:
+```bash
+git clone https://github.com/NENUBioCompute/BioCo-GAT.git
+```
 
 ## 2. Data preparation
 
@@ -49,7 +56,7 @@ The model reads a **preprocessed regional input package**. The distributed packa
 
 The default package has the following location and structure:
 
-```text
+```bash
 datasets/geo_public_prior_server_20261106_v1/bioco_portable/
 ├── manifest.json
 ├── patients.csv
@@ -193,7 +200,7 @@ The smoke profile uses the bundled 40-participant demo, 16 selected regions, one
 
 Each experiment writes to its own directory:
 
-```text
+```bash
 results/<run-id>/
 ├── run.json                         # Parameters, graph prior provenance, and input/code fingerprints
 ├── source_snapshot/                 # Source code snapshot for this experiment
