@@ -1,7 +1,7 @@
 # BioCo-GAT
 
 **BioCo-GAT** (Biologically Informed Context-conditioned Graph Attention Network) distinguishes cognitively normal (CN) individuals from individuals with Alzheimer's disease (AD) using  peripheral blood DNA methylation and clinical background information. The model integrates regional methylation features, gene and pathway priors, age, and blood cell composition in a graph attention network.
-This project provides input preparation, knowledge graph construction and pretraining, model training, external evaluation, independent output validation, and optional interpretation and enrichment analysis.
+
 ---
 
 ## Workflow
